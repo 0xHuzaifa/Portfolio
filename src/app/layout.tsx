@@ -96,6 +96,7 @@ const personSchema = {
   description:
     "Full-stack developer specialising in SaaS platforms, CRMs, and internal tools. Building business software that teams actually use.",
   email: "huzaifa.rb00@gmail.com",
+  telephone: "+923322687775",
   sameAs: ["https://linkedin.com/in/0xhuzaifa", "https://github.com/0xhuzaifa"],
   knowsAbout: [
     "React",

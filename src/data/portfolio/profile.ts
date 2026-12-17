@@ -18,6 +18,7 @@ export const portfolioProfile = {
     "Open to new builds and product collaborations, especially systems that need both solid engineering and thoughtful user experience.",
   contact: {
     email: "huzaifa.rb00@gmail.com",
+    phone: "+92 332 2687775",
     linkedin: "https://linkedin.com/in/0xhuzaifa",
     github: "https://github.com/0xhuzaifa",
     preferredCallToAction:
