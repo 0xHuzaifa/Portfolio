@@ -7,6 +7,7 @@ import {
   Linkedin,
   LoaderCircle,
   Mail,
+  Phone,
   Send,
 } from "lucide-react";
 import { type ChangeEvent, useState } from "react";
@@ -326,6 +327,14 @@ export function ContactPageContent() {
                     aria-hidden="true"
                   />
                   huzaifa.rb00@gmail.com
+                </a>
+                <a href="tel:+923322687775" className={LINK_ROW}>
+                  <Phone
+                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
+                    strokeWidth={1.9}
+                    aria-hidden="true"
+                  />
+                  +92 332 2687775
                 </a>
                 <a
                   href="https://linkedin.com/in/0xhuzaifa"
