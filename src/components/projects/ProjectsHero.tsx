@@ -51,7 +51,7 @@ export function ProjectsHero() {
         {/* ---------- copy column ---------- */}
         <div className="ph-head flex items-center gap-[14px] pt-16 lg:absolute lg:left-[calc(44*var(--s))] lg:top-[calc(158*var(--s))] lg:z-[6] lg:gap-[calc(16*var(--s))] lg:pt-0">
           <span className="h-[20px] w-[3px] rounded-[2px] bg-[hsl(var(--yellow))] lg:h-[calc(22*var(--s))] lg:w-[calc(3*var(--s))]" />
-          <span className="font-data text-[13px] font-bold tracking-[0.04em] text-[hsl(var(--yellow))] lg:text-[calc(15*var(--s))]">
+          <span className="font-data text-[13px] font-bold tracking-[0.04em] text-[hsl(var(--yellow-ink))] lg:text-[calc(15*var(--s))]">
             01
           </span>
           <span className="font-data text-[12px] font-semibold uppercase tracking-[0.18em] lg:text-[calc(14*var(--s))]">
@@ -62,7 +62,7 @@ export function ProjectsHero() {
         <h1 className="ph-head mt-6 text-[clamp(2.5rem,11vw,80px)] font-extrabold leading-[1.04] tracking-[-0.034em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(42*var(--s))] lg:top-[calc(196*var(--s))] lg:z-[6] lg:mt-0 lg:w-[calc(620*var(--s))] lg:text-[calc(76*var(--s))] lg:leading-[calc(86*var(--s))]">
           Systems built
           <br />
-          to create impact<span className="text-[hsl(var(--yellow))]">.</span>
+          to create impact<span className="text-[hsl(var(--yellow-ink))]">.</span>
         </h1>
 
         <p className="ph-head mt-6 max-w-[460px] text-[17px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(44*var(--s))] lg:top-[calc(378*var(--s))] lg:z-[6] lg:mt-0 lg:w-[calc(500*var(--s))] lg:max-w-none lg:text-[calc(20*var(--s))] lg:leading-[calc(34*var(--s))]">
@@ -136,7 +136,7 @@ export function ProjectsHero() {
                   )}
                   <span className="flex h-[54px] w-[54px] flex-none items-center justify-center rounded-[15px] border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] shadow-[0_6px_18px_rgba(0,0,0,0.05)] lg:h-[calc(60*var(--s))] lg:w-[calc(60*var(--s))] lg:rounded-[calc(16*var(--s))]">
                     <Icon
-                      className="h-[24px] w-[24px] text-[hsl(var(--yellow))] lg:h-[calc(26*var(--s))] lg:w-[calc(26*var(--s))]"
+                      className="h-[24px] w-[24px] text-[hsl(var(--yellow-ink))] lg:h-[calc(26*var(--s))] lg:w-[calc(26*var(--s))]"
                       strokeWidth={1.7}
                       aria-hidden="true"
                     />

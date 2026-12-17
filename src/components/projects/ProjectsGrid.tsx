@@ -118,7 +118,7 @@ export function ProjectsGrid({
             <button
               type="button"
               onClick={onClear}
-              className="inline-flex items-center gap-[7px] text-[13px] font-semibold text-[hsl(var(--foreground))] underline underline-offset-4 transition-colors duration-200 hover:text-[hsl(var(--yellow))]"
+              className="inline-flex items-center gap-[7px] text-[13px] font-semibold text-[hsl(var(--foreground))] underline underline-offset-4 transition-colors duration-200 hover:text-[hsl(var(--yellow-ink))]"
             >
               <X className="h-[13px] w-[13px]" strokeWidth={2.4} />
               Clear filter
@@ -155,7 +155,7 @@ export function ProjectsGrid({
             <button
               type="button"
               onClick={() => setVisible((n) => n + BATCH)}
-              className="pg-more inline-flex items-center gap-[10px] rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[26px] py-[13px] text-[14px] font-bold tracking-[0.02em] text-[hsl(var(--foreground))] shadow-[var(--shadow-sm)] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow))]"
+              className="pg-more inline-flex items-center gap-[10px] rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[26px] py-[13px] text-[14px] font-bold tracking-[0.02em] text-[hsl(var(--foreground))] shadow-[var(--shadow-sm)] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow-ink))]"
             >
               LOAD MORE PROJECTS
               <ChevronDown className="h-[16px] w-[16px]" strokeWidth={2.4} />
