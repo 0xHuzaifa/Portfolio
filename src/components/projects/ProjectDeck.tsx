@@ -149,8 +149,8 @@ export function ProjectDeck() {
             aria-pressed={i === active}
             className={`h-[6px] rounded-full transition-[width,background-color] duration-[350ms] ease-[var(--ease)] ${
               i === active
-                ? "w-[20px] bg-[hsl(var(--yellow))]"
-                : "w-[6px] bg-[var(--ink-a20,rgba(17,17,17,0.18))]"
+                ? "w-[20px] bg-[hsl(var(--yellow))] shadow-[0_0_8px_rgba(246,242,60,0.4)]"
+                : "w-[6px] bg-[var(--border-hairline)]"
             }`}
           />
         ))}
@@ -183,54 +183,42 @@ function DeckCard({
       {/* Accent rail along the top edge. */}
       <span
         aria-hidden="true"
-        className={`absolute inset-x-0 top-0 h-[3px] rounded-t-[20px] bg-[hsl(var(--yellow))] transition-opacity duration-300 ${
+        className={`absolute inset-x-0 top-0 h-[3px] rounded-t-[20px] bg-[hsl(var(--yellow))] shadow-[0_0_8px_rgba(246,242,60,0.4)] transition-opacity duration-300 ${
           isActive ? "opacity-100" : "opacity-50"
         }`}
       />
 
-      {/* Cards behind the front one are dimmed, not erased. The old quarter
-          opacity took the title with it, so the deck offered two blanks and no
-          reason to click either. This holds every card readable and lets
-          position, scale and surface carry the hierarchy instead. */}
       <span
         className={`flex h-full flex-col p-[28px] pb-[24px] transition-opacity duration-[400ms] ease-[var(--ease)] ${
           isActive ? "opacity-100" : depth === 1 ? "opacity-80" : "opacity-65"
         }`}
       >
         <span className="mb-[20px] flex items-center justify-between">
-          <span className="font-data text-[11px] font-semibold tracking-[0.14em] text-[hsl(var(--ink-1))]/30">
+          <span className="font-data text-[11px] font-semibold tracking-[0.14em] text-[hsl(var(--yellow))]/60">
             {String(index + 1).padStart(2, "0")}
           </span>
-          <span className="rounded-full border border-[var(--ink-a08)] bg-[var(--ink-a04)] px-[10px] py-[3px] font-data text-[10px] font-semibold uppercase tracking-[0.12em] text-[hsl(var(--ink-1))]/45">
+          <span className="rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[10px] py-[3px] font-data text-[10px] font-semibold uppercase tracking-[0.12em] text-[hsl(var(--foreground))]/70">
             {project.categories[0]}
           </span>
         </span>
 
-        <span className="mb-[12px] block text-[24px] font-extrabold leading-[1.1] tracking-[-0.025em] lg:text-[26px]">
+        <span className="mb-[12px] block text-[24px] font-extrabold leading-[1.1] tracking-[-0.025em] text-[hsl(var(--foreground))] lg:text-[26px]">
           {project.title}
         </span>
 
-        {/* What the thing actually is. The source card had a completion meter
-            in this band and nothing else; with no honest figure to put there,
-            the card was mostly empty space. The description is real copy the
-            project already carries. */}
-        <span className="line-clamp-3 block text-[13px] leading-[1.6] text-[hsl(var(--ink-2))]">
+        <span className="line-clamp-3 block text-[13px] leading-[1.6] text-[hsl(var(--text-secondary))]">
           {project.description}
         </span>
 
-        {/* The design's completion meter. Rendered only for a project that
-            actually carries a figure — a progress bar is a claim, and one
-            invented to fill a slot is the kind that gets asked about in a
-            call. Set `progress` in projects.ts to turn it on. */}
         {typeof project.progress === "number" && (
           <span className="block">
             <span className="mb-[6px] flex justify-between">
-              <span className="font-data text-[10px] font-medium tracking-[0.1em] text-[hsl(var(--ink-1))]/40">
+              <span className="font-data text-[10px] font-medium tracking-[0.1em] text-[hsl(var(--text-muted))]">
                 COMPLETION
               </span>
-              <span className="text-[10px] font-bold">{project.progress}%</span>
+              <span className="text-[10px] font-bold text-[hsl(var(--foreground))]">{project.progress}%</span>
             </span>
-            <span className="block h-[4px] overflow-hidden rounded-full bg-[hsl(var(--ink-1))]/[0.07]">
+            <span className="block h-[4px] overflow-hidden rounded-full bg-[var(--border-hairline)]">
               <span
                 className="block h-full rounded-full bg-[linear-gradient(90deg,hsl(var(--yellow)),hsl(var(--yellow-deep)))] transition-[width] duration-[800ms] ease-[var(--ease)]"
                 style={{ width: `${project.progress}%` }}
@@ -243,7 +231,7 @@ function DeckCard({
           {project.categories.map((tag) => (
             <span
               key={tag}
-              className="rounded-full border border-[var(--ink-a08)] bg-[var(--ink-a04)] px-[9px] py-[3px] font-data text-[10px] font-medium tracking-[0.08em] text-[hsl(var(--ink-1))]/50"
+              className="rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[9px] py-[3px] font-data text-[10px] font-medium tracking-[0.08em] text-[hsl(var(--foreground))]/70"
             >
               {tag}
             </span>

@@ -36,7 +36,7 @@ export function SystemShots({
   return (
     <>
       <div className="flex items-center justify-between gap-6">
-        <h2 className="text-[26px] font-extrabold tracking-[-0.03em] lg:text-[30px]">
+        <h2 className="text-[26px] font-extrabold tracking-[-0.03em] text-[hsl(var(--foreground))] lg:text-[30px]">
           Screenshots
         </h2>
 
@@ -47,7 +47,7 @@ export function SystemShots({
               onClick={() => setPage((n) => n - 1)}
               disabled={page === 0}
               aria-label="Previous screenshots"
-              className="flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[var(--ink-a12)] transition-[background-color,opacity] duration-200 hover:bg-[var(--ink-a04)] disabled:pointer-events-none disabled:opacity-35"
+              className="flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[var(--border-hairline)] text-[hsl(var(--foreground))] transition-all duration-200 hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow))] disabled:pointer-events-none disabled:opacity-35"
             >
               <ArrowLeft className="h-[17px] w-[17px]" strokeWidth={1.9} />
             </button>
@@ -56,7 +56,7 @@ export function SystemShots({
               onClick={() => setPage((n) => n + 1)}
               disabled={page >= pages - 1}
               aria-label="More screenshots"
-              className="flex h-[42px] w-[42px] items-center justify-center rounded-full bg-[hsl(var(--ink-1))] text-[hsl(var(--paper))] transition-opacity duration-200 hover:opacity-85 disabled:pointer-events-none disabled:opacity-35"
+              className="flex h-[42px] w-[42px] items-center justify-center rounded-full bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_0_10px_rgba(246,242,60,0.35)] transition-opacity duration-200 hover:opacity-85 disabled:pointer-events-none disabled:opacity-35"
             >
               <ArrowRight className="h-[17px] w-[17px]" strokeWidth={1.9} />
             </button>
@@ -70,7 +70,7 @@ export function SystemShots({
             key={typeof image === "string" ? image : image.src}
             type="button"
             onClick={() => setLightbox(start + i)}
-            className="group overflow-hidden rounded-[14px] border border-[var(--ink-a12)] bg-[hsl(var(--beige-2))] transition-[transform,box-shadow] duration-300 ease-[var(--ease)] hover:-translate-y-[3px] hover:shadow-[var(--shadow-sm)]"
+            className="group overflow-hidden rounded-[14px] border border-[var(--border-hairline)] bg-[var(--surface-card)] transition-[transform,box-shadow] duration-300 ease-[var(--ease)] hover:-translate-y-[3px] hover:shadow-[var(--shadow-sm)]"
           >
             <Image
               src={image}

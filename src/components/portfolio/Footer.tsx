@@ -51,6 +51,13 @@ const social: { label: string; href: string; icon: React.ReactNode }[] = [
     ),
   },
   {
+    label: "Phone",
+    href: "tel:+923322687775",
+    icon: (
+      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+    ),
+  },
+  {
     label: "Resume",
     href: "/about",
     icon: (
@@ -81,13 +88,13 @@ export function Footer() {
       <div style={scale} className={halfStageClass}>
         {/* divider with its glowing origin dot — the dot lands first and the
             rule is drawn out of it */}
-        <div className="ft-rule relative h-px w-full bg-[rgba(17,17,17,0.12)] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(190*var(--s))] lg:z-[2] lg:w-[calc(1480*var(--s))]" />
-        <span className="ft-dot absolute left-0 hidden rounded-full bg-[hsl(var(--yellow))] shadow-[0_0_14px_3px_rgba(246,242,60,0.7)] lg:block lg:left-[calc(66*var(--s))] lg:top-[calc(185*var(--s))] lg:z-[3] lg:h-[calc(11*var(--s))] lg:w-[calc(11*var(--s))]" />
+        <div className="ft-rule relative h-px w-full bg-[var(--border-hairline)] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(190*var(--s))] lg:z-[2] lg:w-[calc(1480*var(--s))]" />
+        <span className="ft-dot absolute left-0 hidden rounded-full bg-[hsl(var(--yellow))] shadow-[0_0_14px_3px_rgba(246,242,60,0.8)] lg:block lg:left-[calc(66*var(--s))] lg:top-[calc(185*var(--s))] lg:z-[3] lg:h-[calc(11*var(--s))] lg:w-[calc(11*var(--s))]" />
 
         <div className="mt-8 flex flex-col gap-6 lg:mt-0 lg:block">
-          <div className="ft-copy text-[14px] leading-[1.6] text-[hsl(var(--ink-2))] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(220*var(--s))] lg:z-[3] lg:text-[calc(15*var(--s))]">
+          <div className="ft-copy text-[14px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(220*var(--s))] lg:z-[3] lg:text-[calc(15*var(--s))]">
             <div>
-              &copy; {new Date().getFullYear()} 0xHuzaifa. All rights reserved.
+              &copy; {new Date().getFullYear()} <span className="text-[hsl(var(--yellow))] font-semibold">0x</span><span className="font-bold text-[hsl(var(--foreground))]">Huzaifa</span>. All rights reserved.
             </div>
             <div>Built with precision. Designed for impact.</div>
           </div>
@@ -97,7 +104,7 @@ export function Footer() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="ft-social inline-flex items-center gap-[9px] text-[14px] transition-opacity hover:opacity-70 lg:gap-[calc(9*var(--s))] lg:text-[calc(15*var(--s))]"
+                className="ft-social inline-flex items-center gap-[9px] text-[14px] text-[hsl(var(--foreground))]/80 transition-colors hover:text-[hsl(var(--yellow))] lg:gap-[calc(9*var(--s))] lg:text-[calc(15*var(--s))]"
               >
                 <svg
                   aria-hidden="true"
@@ -107,7 +114,7 @@ export function Footer() {
                   strokeWidth={2}
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="h-[19px] w-[19px] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]"
+                  className="h-[19px] w-[19px] text-[hsl(var(--yellow))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]"
                 >
                   {item.icon}
                 </svg>

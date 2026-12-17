@@ -44,14 +44,14 @@ export function AboutHowIWork() {
         {/* ---------- head ---------- */}
         <div className="lg:absolute lg:left-[calc(97*var(--s))] lg:top-[calc(130*var(--s))] lg:w-[calc(650*var(--s))]">
           <AboutEyebrow className="aw-head">How I work</AboutEyebrow>
-          <h2 className="aw-head mt-6 text-[clamp(2.25rem,9vw,60px)] font-extrabold leading-[1.02] tracking-[-0.033em] lg:mt-[calc(36*var(--s))] lg:text-[calc(97*var(--s))] lg:leading-[calc(97*var(--s))]">
+          <h2 className="aw-head mt-6 text-[clamp(2.25rem,9vw,60px)] font-extrabold leading-[1.02] tracking-[-0.033em] text-[hsl(var(--foreground))] lg:mt-[calc(36*var(--s))] lg:text-[calc(97*var(--s))] lg:leading-[calc(97*var(--s))]">
             Decisions before
             <br />
-            keystrokes<span className="text-[hsl(var(--yellow-deep))]">.</span>
+            keystrokes<span className="text-[hsl(var(--yellow))]">.</span>
           </h2>
         </div>
 
-        <p className="aw-head mt-6 max-w-[520px] text-[17px] leading-[1.6] text-[hsl(var(--ink-2))] lg:absolute lg:left-[calc(972*var(--s))] lg:top-[calc(178*var(--s))] lg:mt-0 lg:w-[calc(535*var(--s))] lg:max-w-none lg:text-[calc(19*var(--s))] lg:leading-[calc(31*var(--s))]">
+        <p className="aw-head mt-6 max-w-[520px] text-[17px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(972*var(--s))] lg:top-[calc(178*var(--s))] lg:mt-0 lg:w-[calc(535*var(--s))] lg:max-w-none lg:text-[calc(19*var(--s))] lg:leading-[calc(31*var(--s))]">
           Most bugs in business systems are UX decisions, not code errors. So
           the work starts before the editor is open.
         </p>
@@ -62,20 +62,20 @@ export function AboutHowIWork() {
             <div key={point.n} className="aw-col lg:flex-1">
               <div
                 aria-hidden="true"
-                className="aw-col-ghost font-extrabold leading-[0.72] text-[rgba(17,17,17,0.055)] text-[64px] lg:text-[calc(81*var(--s))]"
+                className="aw-col-ghost font-extrabold leading-[0.72] text-[var(--ghost-numeral)] text-[64px] lg:text-[calc(81*var(--s))]"
               >
                 {point.n}
               </div>
 
-              <div className="aw-col-rule mt-4 h-px w-full origin-left bg-[var(--ink-a12)] lg:mt-[calc(16*var(--s))]" />
+              <div className="aw-col-rule mt-4 h-px w-full origin-left bg-[var(--border-hairline)] lg:mt-[calc(16*var(--s))]" />
 
-              <div className="aw-col-title mt-6 text-[22px] font-extrabold leading-[1.1] tracking-[-0.02em] lg:mt-[calc(26*var(--s))] lg:text-[calc(32*var(--s))] lg:leading-[calc(35*var(--s))]">
+              <div className="aw-col-title mt-6 text-[22px] font-extrabold leading-[1.1] tracking-[-0.02em] text-[hsl(var(--foreground))] lg:mt-[calc(26*var(--s))] lg:text-[calc(32*var(--s))] lg:leading-[calc(35*var(--s))]">
                 {point.title[0]}
                 <br />
                 {point.title[1]}
               </div>
 
-              <p className="aw-col-body mt-4 text-[15px] leading-[1.6] text-[hsl(var(--ink-2))] lg:mt-[calc(20*var(--s))] lg:text-[calc(19*var(--s))] lg:leading-[calc(31*var(--s))]">
+              <p className="aw-col-body mt-4 text-[15px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:mt-[calc(20*var(--s))] lg:text-[calc(19*var(--s))] lg:leading-[calc(31*var(--s))]">
                 {point.body}
               </p>
             </div>

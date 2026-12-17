@@ -4,6 +4,7 @@ import "./globals.css";
 import { ChatLauncher } from "@/components/assistant/ChatLauncher";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -95,6 +96,7 @@ const personSchema = {
   description:
     "Full-stack developer specialising in SaaS platforms, CRMs, and internal tools. Building business software that teams actually use.",
   email: "huzaifa.rb00@gmail.com",
+  telephone: "+923322687775",
   sameAs: ["https://linkedin.com/in/0xhuzaifa", "https://github.com/0xhuzaifa"],
   knowsAbout: [
     "React",
@@ -134,13 +136,20 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
         />
-        <TooltipProvider delayDuration={150}>
-          <SiteHeader />
-          <main className="min-h-dvh">{children}</main>
-          <SiteFooter />
-          <ChatLauncher />
-          <Toaster richColors position="top-right" />
-        </TooltipProvider>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem
+          disableTransitionOnChange={false}
+        >
+          <TooltipProvider delayDuration={150}>
+            <SiteHeader />
+            <main className="min-h-dvh">{children}</main>
+            <SiteFooter />
+            <ChatLauncher />
+            <Toaster richColors position="top-right" />
+          </TooltipProvider>
+        </ThemeProvider>
       </body>
     </html>
   );

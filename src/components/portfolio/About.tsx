@@ -116,22 +116,15 @@ export function About() {
           </span>
         </div>
 
-        <h2 className="mt-6 text-[clamp(2.25rem,9vw,67px)] font-extrabold leading-[0.96] tracking-[-0.03em] lg:absolute lg:left-[calc(119*var(--s))] lg:top-[calc(195*var(--s))] lg:z-[5] lg:mt-0 lg:text-[calc(67*var(--s))] lg:leading-[calc(64*var(--s))]">
+        <h2 className="mt-6 text-[clamp(2.25rem,9vw,67px)] font-extrabold leading-[0.96] tracking-[-0.03em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(119*var(--s))] lg:top-[calc(195*var(--s))] lg:z-[5] lg:mt-0 lg:text-[calc(67*var(--s))] lg:leading-[calc(64*var(--s))]">
           {claims.map((claim, i) => (
-            // The line-height here is tighter than the type size, so a bare
-            // mask would shave the descender off "System Builder." The
-            // clearance is padded onto the INNER span — the one that moves —
-            // rather than the wrapper, so it counts towards the height the
-            // reveal translates by and the text still clears the mask
-            // completely at yPercent 110. The wrapper pulls the same amount
-            // back off as negative margin, so the line advance is unchanged.
             <span
               key={claim}
               className="ab-line -mb-[0.22em] block overflow-hidden"
             >
               <span
                 className={`ab-line-text block pb-[0.22em] ${
-                  i === claims.length - 1 ? "text-[hsl(var(--yellow-deep))]" : ""
+                  i === claims.length - 1 ? "text-[hsl(var(--yellow))]" : ""
                 }`}
               >
                 {claim}
@@ -140,14 +133,14 @@ export function About() {
           ))}
         </h2>
 
-        <p className="ab-lead mt-6 max-w-[460px] text-[17px] leading-[1.5] text-[hsl(var(--ink-2))] lg:absolute lg:left-[calc(117*var(--s))] lg:top-[calc(416*var(--s))] lg:z-[5] lg:mt-0 lg:w-[calc(440*var(--s))] lg:max-w-none lg:text-[calc(18*var(--s))] lg:leading-[calc(26*var(--s))]">
+        <p className="ab-lead mt-6 max-w-[460px] text-[17px] leading-[1.5] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(117*var(--s))] lg:top-[calc(416*var(--s))] lg:z-[5] lg:mt-0 lg:w-[calc(440*var(--s))] lg:max-w-none lg:text-[calc(18*var(--s))] lg:leading-[calc(26*var(--s))]">
           I help businesses turn complex problems into scalable, reliable, and
           impactful digital systems.
         </p>
 
         <Link
           href="/about"
-          className="ab-cta mt-8 inline-flex h-[48px] items-center gap-[12px] rounded-[14px] border border-[var(--glass-border)] bg-[var(--glass-fill-strong)] px-[22px] text-[15px] font-bold shadow-[var(--shadow-sm)] backdrop-blur-[16px] transition-transform duration-200 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[3px] lg:absolute lg:left-[calc(116*var(--s))] lg:top-[calc(529*var(--s))] lg:z-[5] lg:mt-0 lg:h-[calc(50*var(--s))] lg:gap-[calc(12*var(--s))] lg:rounded-[calc(14*var(--s))] lg:px-[calc(24*var(--s))] lg:text-[calc(16*var(--s))]"
+          className="ab-cta mt-8 inline-flex h-[48px] items-center gap-[12px] rounded-[14px] border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[22px] text-[15px] font-bold text-[hsl(var(--foreground))] shadow-[var(--shadow-sm)] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow))] lg:absolute lg:left-[calc(116*var(--s))] lg:top-[calc(529*var(--s))] lg:z-[5] lg:mt-0 lg:h-[calc(50*var(--s))] lg:gap-[calc(12*var(--s))] lg:rounded-[calc(14*var(--s))] lg:px-[calc(24*var(--s))] lg:text-[calc(16*var(--s))]"
         >
           Know more about me
           <Glyph
@@ -161,58 +154,63 @@ export function About() {
         {/* ---------- portrait card ----------
             The frame clips, which is the whole mechanism: the sequence walks
             the portrait up from below this box's bottom edge. */}
-        <div className="ab-frame relative mt-10 h-[320px] overflow-hidden rounded-[28px] border border-[var(--glass-border)] bg-[hsl(var(--beige-2))] shadow-[var(--shadow)] sm:h-[420px] lg:absolute lg:left-[calc(773*var(--s))] lg:top-[calc(98*var(--s))] lg:z-[2] lg:mt-0 lg:h-[calc(510*var(--s))] lg:w-[calc(704*var(--s))] lg:rounded-[calc(28*var(--s))]">
+        <div className="ab-frame relative mt-10 h-[320px] overflow-hidden rounded-[28px] border border-[var(--border-hairline)] bg-[var(--surface-card)] shadow-[var(--shadow)] sm:h-[420px] lg:absolute lg:left-[calc(773*var(--s))] lg:top-[calc(98*var(--s))] lg:z-[2] lg:mt-0 lg:h-[calc(510*var(--s))] lg:w-[calc(704*var(--s))] lg:rounded-[calc(28*var(--s))]">
+          {/* Subtle blue depth gradient behind cutout */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(59,130,246,0.12),transparent_70%)]"
+          />
           <Image
             src="/no-bg-profile.png"
             alt="Huzaifa Ahmed"
             width={1024}
             height={1024}
-            className="ab-portrait pointer-events-none absolute bottom-0 left-1/2 h-auto w-[74%] max-w-none -translate-x-1/2 select-none object-contain"
+            className="ab-portrait pointer-events-none absolute bottom-0 left-1/2 h-auto w-[74%] max-w-none -translate-x-1/2 select-none object-contain drop-shadow-[0_16px_30px_rgba(0,0,0,0.4)]"
           />
         </div>
 
         {/* availability chip, overhanging the card's bottom-right corner */}
-        <div className="ab-chip mt-4 flex items-center justify-between gap-4 rounded-[18px] border border-white/70 bg-white/[0.62] p-[18px] shadow-[0_10px_26px_rgba(0,0,0,0.08)] backdrop-blur-[10px] [transform:translateZ(0)] lg:absolute lg:left-[calc(1192*var(--s))] lg:top-[calc(513*var(--s))] lg:z-[4] lg:mt-0 lg:h-[calc(95*var(--s))] lg:w-[calc(297*var(--s))] lg:gap-0 lg:rounded-[calc(18*var(--s))] lg:px-[calc(22*var(--s))] lg:py-0">
+        <div className="ab-chip mt-4 flex items-center justify-between gap-4 rounded-[18px] border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] p-[18px] shadow-[var(--shadow-sm)] backdrop-blur-[12px] [transform:translateZ(0)] lg:absolute lg:left-[calc(1192*var(--s))] lg:top-[calc(513*var(--s))] lg:z-[4] lg:mt-0 lg:h-[calc(95*var(--s))] lg:w-[calc(297*var(--s))] lg:gap-0 lg:rounded-[calc(18*var(--s))] lg:px-[calc(22*var(--s))] lg:py-0">
           <div>
-            <div className="flex items-center gap-[9px] text-[15px] font-bold lg:gap-[calc(9*var(--s))] lg:text-[calc(16*var(--s))]">
+            <div className="flex items-center gap-[9px] text-[15px] font-bold text-[hsl(var(--foreground))] lg:gap-[calc(9*var(--s))] lg:text-[calc(16*var(--s))]">
               {/* Status light. Pulses on its own clock in CSS — the sequence
                   deliberately never touches it, so it keeps breathing once the
                   scroll has moved on. */}
-              <span className="ab-live h-[9px] w-[9px] rounded-full bg-[hsl(var(--yellow))] lg:h-[calc(9*var(--s))] lg:w-[calc(9*var(--s))]" />
+              <span className="ab-live h-[9px] w-[9px] rounded-full bg-[hsl(var(--yellow))] shadow-[0_0_10px_rgba(246,242,60,0.8)] lg:h-[calc(9*var(--s))] lg:w-[calc(9*var(--s))]" />
               Based in Pakistan
             </div>
-            <div className="mt-[6px] text-[13px] text-[hsl(var(--ink-2))] lg:mt-[calc(7*var(--s))] lg:text-[calc(14*var(--s))]">
+            <div className="mt-[6px] text-[13px] text-[hsl(var(--text-secondary))] lg:mt-[calc(7*var(--s))] lg:text-[calc(14*var(--s))]">
               Available for new opportunities
             </div>
           </div>
-          <Glyph className="h-[22px] w-[22px] flex-none text-[hsl(var(--yellow-deep))] lg:h-[calc(26*var(--s))] lg:w-[calc(26*var(--s))]">
+          <Glyph className="h-[22px] w-[22px] flex-none text-[hsl(var(--yellow))] lg:h-[calc(26*var(--s))] lg:w-[calc(26*var(--s))]">
             <circle cx="12" cy="12" r="9" />
             <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
           </Glyph>
         </div>
 
         {/* ---------- divider + stat cards ---------- */}
-        <div className="ab-rule mt-10 hidden h-px bg-[var(--ink-a08)] lg:absolute lg:left-[calc(116*var(--s))] lg:top-[calc(649*var(--s))] lg:z-[2] lg:mt-0 lg:block lg:w-[calc(1388*var(--s))]" />
+        <div className="ab-rule mt-10 hidden h-px bg-[var(--border-hairline)] lg:absolute lg:left-[calc(116*var(--s))] lg:top-[calc(649*var(--s))] lg:z-[2] lg:mt-0 lg:block lg:w-[calc(1388*var(--s))]" />
 
         <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:absolute lg:left-[calc(123*var(--s))] lg:top-[calc(672*var(--s))] lg:z-[3] lg:mt-0 lg:flex lg:h-[calc(135*var(--s))] lg:w-[calc(1356*var(--s))] lg:gap-[calc(27*var(--s))]">
           {stats.map((stat) => (
             <div
               key={stat.label}
-              className="ab-stat flex items-center gap-[16px] rounded-[20px] border border-[var(--glass-border)] bg-[var(--glass-fill)] p-[20px] shadow-[var(--shadow-sm)] backdrop-blur-[16px] [transform:translateZ(0)] lg:flex-1 lg:gap-[calc(18*var(--s))] lg:rounded-[calc(20*var(--s))] lg:px-[calc(24*var(--s))] lg:py-0"
+              className="ab-stat flex items-center gap-[16px] rounded-[20px] border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] p-[20px] shadow-[var(--shadow-sm)] backdrop-blur-[16px] [transform:translateZ(0)] lg:flex-1 lg:gap-[calc(18*var(--s))] lg:rounded-[calc(20*var(--s))] lg:px-[calc(24*var(--s))] lg:py-0"
             >
-              <span className="flex h-[48px] w-[48px] flex-none items-center justify-center rounded-[14px] bg-[hsl(var(--yellow))] lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))] lg:rounded-[calc(14*var(--s))]">
+              <span className="flex h-[48px] w-[48px] flex-none items-center justify-center rounded-[14px] bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_4px_12px_rgba(246,242,60,0.3)] lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))] lg:rounded-[calc(14*var(--s))]">
                 <Glyph className="h-[22px] w-[22px] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]">
                   {stat.icon}
                 </Glyph>
               </span>
               <div>
-                <div className="text-[28px] font-extrabold leading-none tracking-[-0.02em] lg:text-[calc(32*var(--s))]">
+                <div className="text-[28px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--foreground))] lg:text-[calc(32*var(--s))]">
                   {stat.value}
                 </div>
-                <div className="mt-[6px] text-[14px] text-[hsl(var(--ink-2))] lg:mt-[calc(8*var(--s))] lg:text-[calc(15*var(--s))]">
+                <div className="mt-[6px] text-[14px] text-[hsl(var(--text-secondary))] lg:mt-[calc(8*var(--s))] lg:text-[calc(15*var(--s))]">
                   {stat.label}
                 </div>
-                <div className="ab-stat-bar mt-[8px] h-[3px] w-[30px] bg-[hsl(var(--yellow))] lg:mt-[calc(9*var(--s))] lg:w-[calc(34*var(--s))]" />
+                <div className="ab-stat-bar mt-[8px] h-[3px] w-[30px] bg-[hsl(var(--yellow))] shadow-[0_0_6px_rgba(246,242,60,0.3)] lg:mt-[calc(9*var(--s))] lg:w-[calc(34*var(--s))]" />
               </div>
             </div>
           ))}

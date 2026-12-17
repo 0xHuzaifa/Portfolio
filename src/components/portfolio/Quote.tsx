@@ -45,8 +45,8 @@ export function Quote() {
   return (
     <section ref={root} style={stageStyle} className={sectionClass}>
       <div style={scale} className={stageClass}>
-        <div className="qt-panel relative flex flex-col gap-8 rounded-[28px] border border-[var(--glass-border)] bg-[var(--glass-fill)] p-[28px] shadow-[var(--shadow)] backdrop-blur-[16px] [transform:translateZ(0)] lg:absolute lg:left-[calc(60*var(--s))] lg:top-[calc(224*var(--s))] lg:h-[calc(427*var(--s))] lg:w-[calc(1500*var(--s))] lg:gap-0 lg:rounded-[calc(44*var(--s))] lg:p-0">
-          <span className="qt-mark inline-block font-hand text-[64px] font-bold leading-[0.6] text-[hsl(var(--yellow-deep))] lg:absolute lg:left-[calc(68*var(--s))] lg:top-[calc(52*var(--s))] lg:text-[calc(150*var(--s))]">
+        <div className="qt-panel relative flex flex-col gap-8 rounded-[28px] border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] p-[28px] shadow-[var(--shadow)] backdrop-blur-[16px] [transform:translateZ(0)] lg:absolute lg:left-[calc(60*var(--s))] lg:top-[calc(224*var(--s))] lg:h-[calc(427*var(--s))] lg:w-[calc(1500*var(--s))] lg:gap-0 lg:rounded-[calc(44*var(--s))] lg:p-0">
+          <span className="qt-mark inline-block font-hand text-[64px] font-bold leading-[0.6] text-[hsl(var(--yellow))] lg:absolute lg:left-[calc(68*var(--s))] lg:top-[calc(52*var(--s))] lg:text-[calc(150*var(--s))]">
             &ldquo;
           </span>
 
@@ -54,7 +54,7 @@ export function Quote() {
               Each carries a real space after it as a text node, rather than
               margin, so the paragraph still wraps and collapses at line ends
               exactly as it did before the split. */}
-          <p className="text-[30px] font-extrabold leading-[1.14] tracking-[-0.02em] lg:absolute lg:left-[calc(366*var(--s))] lg:top-[calc(48*var(--s))] lg:w-[calc(700*var(--s))] lg:text-[calc(74*var(--s))] lg:leading-[calc(71*var(--s))]">
+          <p className="text-[30px] font-extrabold leading-[1.14] tracking-[-0.02em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(366*var(--s))] lg:top-[calc(48*var(--s))] lg:w-[calc(700*var(--s))] lg:text-[calc(74*var(--s))] lg:leading-[calc(71*var(--s))]">
             <span className="qt-clause">
               {setup.map((word) => (
                 <Fragment key={word}>
@@ -68,16 +68,16 @@ export function Quote() {
                   <span className="qt-word inline-block">{word}</span>{" "}
                 </Fragment>
               ))}
-              <span className="qt-punchline inline-block">invisible</span>
-              <span className="qt-stop inline-block text-[hsl(var(--yellow-deep))]">
+              <span className="qt-punchline inline-block text-[hsl(var(--yellow))]">invisible</span>
+              <span className="qt-stop inline-block text-[hsl(var(--yellow))]">
                 .
               </span>
             </span>
           </p>
 
           <div className="lg:absolute lg:left-[calc(1123*var(--s))] lg:top-[calc(140*var(--s))] lg:w-[calc(300*var(--s))]">
-            <div className="qt-credit-rule h-[2px] w-[26px] bg-[hsl(var(--yellow))] lg:mb-[calc(18*var(--s))] lg:h-[calc(3*var(--s))] lg:w-[calc(30*var(--s))]" />
-            <p className="qt-credit mt-4 text-[17px] leading-[1.6] lg:mt-0 lg:text-[calc(27*var(--s))] lg:leading-[calc(41*var(--s))]">
+            <div className="qt-credit-rule h-[2px] w-[26px] bg-[hsl(var(--yellow))] shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:mb-[calc(18*var(--s))] lg:h-[calc(3*var(--s))] lg:w-[calc(30*var(--s))]" />
+            <p className="qt-credit mt-4 text-[17px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:mt-0 lg:text-[calc(27*var(--s))] lg:leading-[calc(41*var(--s))]">
               I build systems that don&rsquo;t just work — they create real
               value for real people.
             </p>

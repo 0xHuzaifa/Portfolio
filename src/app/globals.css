@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "tw-animate-css";
 
+@custom-variant dark (&:where(.dark, .dark *));
+
 @keyframes fade-up {
   from {
     opacity: 0;
@@ -15,7 +17,7 @@
 
 @layer base {
   :root {
-    /* --- palette (design system §1) — HSL triplets so hsl(var(--x)) works --- */
+    /* --- Core Palette (Light Mode Base) --- */
     --beige-1: 40 27% 85%; /* #E3DCCE page canvas */
     --beige-2: 41 26% 81%; /* #DBD3C2 layered panel */
     --beige-3: 41 24% 77%; /* #D2C9B5 deepest warm neutral */
@@ -23,8 +25,34 @@
     --ink-2: 0 0% 33%; /* #555555 */
     --ink-3: 37 7% 51%; /* #8A8378 */
     --paper: 0 0% 100%;
-    --yellow: 59 91% 60%; /* #F6F23C — the one accent */
+    --yellow: 59 91% 60%; /* #F6F23C — primary brand yellow */
     --yellow-deep: 59 72% 50%; /* #DCD824 pressed */
+
+    /* --- Semantic Tokens --- */
+    --background-primary: var(--beige-1);
+    --background-secondary: var(--beige-2);
+    --background-elevated: var(--paper);
+    --surface-card: var(--paper);
+    --surface-glass: rgba(255, 255, 255, 0.25);
+    --surface-glass-strong: rgba(255, 255, 255, 0.55);
+    --surface-glass-border: rgba(255, 255, 255, 0.35);
+
+    --text-primary: var(--ink-1);
+    --text-secondary: var(--ink-2);
+    --text-muted: var(--ink-3);
+
+    --accent-yellow: var(--yellow);
+    --accent-yellow-hover: var(--yellow-deep);
+    --accent-yellow-text: var(--ink-1);
+
+    --accent-blue: 217 91% 60%;
+    --accent-blue-subtle: rgba(59, 130, 246, 0.12);
+    --glow-blue: rgba(59, 130, 246, 0.15);
+
+    --border-subtle: var(--beige-3);
+    --border-hairline: rgba(17, 17, 17, 0.12);
+    --ghost-numeral: rgba(17, 17, 17, 0.05);
+    --diagram-connector: rgba(17, 17, 17, 0.34);
 
     /* --- glass + alpha inks (literal rgba, not triplets) --- */
     --glass-fill: rgba(255, 255, 255, 0.25);
@@ -38,7 +66,7 @@
     --ink-a12: rgba(17, 17, 17, 0.12);
     --bg-type: rgba(17, 17, 17, 0.05);
 
-    /* --- the one shadow (design system §4) --- */
+    /* --- shadow tokens --- */
     --shadow: 0 30px 80px rgba(0, 0, 0, 0.08);
     --shadow-hover: 0 38px 90px rgba(0, 0, 0, 0.1);
     --shadow-sm: 0 12px 34px rgba(0, 0, 0, 0.06);
@@ -73,6 +101,86 @@
     --radius: 0.875rem;
   }
 
+  .dark,
+  html.dark {
+    color-scheme: dark;
+
+    /* --- 60% Dominant Foundation: Deep Black / Near-Black Layering --- */
+    --beige-1: 232 15% 5%; /* #08090D deepest black obsidian */
+    --beige-2: 230 14% 8%; /* #0E1017 layered section backdrop */
+    --beige-3: 228 10% 16%; /* #222634 subtle borders */
+    --paper: 228 13% 9%; /* #12141D card surface */
+
+    --background-primary: var(--beige-1);
+    --background-secondary: var(--beige-2);
+    --background-elevated: 228 12% 12%; /* #161924 raised elements */
+    --surface-card: var(--paper);
+    --surface-glass: rgba(18, 20, 29, 0.65);
+    --surface-glass-strong: rgba(24, 28, 40, 0.85);
+    --surface-glass-border: rgba(255, 255, 255, 0.09);
+
+    /* --- 30% Supporting Neutral Layer --- */
+    --ink-1: 220 15% 96%; /* #F3F4F7 near-white primary text */
+    --ink-2: 222 12% 70%; /* #A4ABC0 soft slate secondary text */
+    --ink-3: 220 10% 48%; /* #6F7587 muted tertiary text */
+
+    --text-primary: var(--ink-1);
+    --text-secondary: var(--ink-2);
+    --text-muted: var(--ink-3);
+
+    /* --- 10% Accent Layer: Yellow Primary & Subtle Blue Secondary --- */
+    --yellow: 54 98% 54%; /* #FCEE0A primary luminous yellow */
+    --yellow-deep: 50 100% 46%; /* #EAB308 pressed yellow */
+    --accent-yellow: var(--yellow);
+    --accent-yellow-hover: var(--yellow-deep);
+    --accent-yellow-text: 0 0% 7%; /* Black text on yellow for AAA contrast */
+
+    --accent-blue: 217 91% 60%; /* #3B82F6 subtle technical blue */
+    --accent-blue-subtle: rgba(59, 130, 246, 0.14);
+    --glow-blue: rgba(59, 130, 246, 0.18);
+    --diagram-connector: rgba(96, 165, 250, 0.35);
+
+    /* --- Glass & Alpha Inks (Adapted for dark backdrop) --- */
+    --glass-fill: rgba(18, 20, 29, 0.65);
+    --glass-fill-strong: rgba(24, 28, 40, 0.85);
+    --glass-border: rgba(255, 255, 255, 0.09);
+    --glass-border-ink: rgba(255, 255, 255, 0.08);
+    --glass-blur: blur(22px) saturate(140%);
+    --ink-a04: rgba(255, 255, 255, 0.04);
+    --ink-a06: rgba(255, 255, 255, 0.06);
+    --ink-a08: rgba(255, 255, 255, 0.08);
+    --ink-a12: rgba(255, 255, 255, 0.12);
+    --bg-type: rgba(255, 255, 255, 0.035);
+
+    --border-subtle: var(--beige-3);
+    --border-hairline: rgba(255, 255, 255, 0.08);
+    --ghost-numeral: rgba(255, 255, 255, 0.035);
+
+    /* --- Shadows for dark depth --- */
+    --shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+    --shadow-hover: 0 38px 90px rgba(0, 0, 0, 0.65);
+    --shadow-sm: 0 12px 34px rgba(0, 0, 0, 0.4);
+
+    /* --- Semantic Aliases --- */
+    --background: var(--beige-1);
+    --foreground: var(--ink-1);
+    --card: var(--paper);
+    --card-foreground: var(--ink-1);
+    --popover: var(--paper);
+    --popover-foreground: var(--ink-1);
+    --primary: var(--yellow);
+    --primary-foreground: 0 0% 7%; /* Black text on yellow for maximum legibility */
+    --secondary: var(--beige-2);
+    --secondary-foreground: var(--ink-1);
+    --muted: var(--beige-2);
+    --muted-foreground: var(--ink-2);
+    --accent: var(--yellow);
+    --accent-foreground: 0 0% 7%;
+    --border: var(--beige-3);
+    --input: var(--beige-3);
+    --ring: var(--yellow);
+  }
+
   * {
     border-color: hsl(var(--border));
     outline-color: hsl(var(--ring));
@@ -86,13 +194,12 @@
     min-height: 100vh;
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));
-    /* Inlined, not custom props: Tailwind v4 prunes `--font-*` names as theme vars. */
     font-family: var(--font-geist-sans), "Inter", system-ui, sans-serif;
   }
 
   ::selection {
     background: hsl(var(--yellow));
-    color: hsl(var(--ink-1));
+    color: #111111;
   }
 
   a {
@@ -116,6 +223,22 @@
   }
 
   ::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--ink-3));
+  }
+
+  html.dark ::-webkit-scrollbar-track,
+  .dark ::-webkit-scrollbar-track {
+    background: hsl(var(--beige-1));
+  }
+
+  html.dark ::-webkit-scrollbar-thumb,
+  .dark ::-webkit-scrollbar-thumb {
+    border: 2px solid hsl(var(--beige-1));
+    background: hsl(var(--beige-3));
+  }
+
+  html.dark ::-webkit-scrollbar-thumb:hover,
+  .dark ::-webkit-scrollbar-thumb:hover {
     background: hsl(var(--ink-3));
   }
 }
@@ -440,6 +563,70 @@ body:has(.hero-stage) .site-nav {
   text-shadow: 0 2px 10px rgba(246, 242, 60, 0.35);
 }
 
+/* --- Dark mode overrides for Trust stage & stat cards --- */
+.dark .trust-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background:
+    radial-gradient(circle at 50% 18%, rgba(246, 242, 60, 0.12), transparent 62%),
+    linear-gradient(
+      160deg,
+      rgba(26, 30, 44, 0.82),
+      rgba(18, 20, 29, 0.72) 55%,
+      rgba(14, 16, 23, 0.9)
+    );
+  box-shadow:
+    inset 0 1px 1px rgba(255, 255, 255, 0.15),
+    inset 0 -8px 20px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(246, 242, 60, 0.08),
+    0 12px 36px rgba(0, 0, 0, 0.5);
+}
+
+.dark .trust-card::before {
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.4),
+    rgba(255, 255, 255, 0.06) 45%,
+    rgba(246, 242, 60, 0.75)
+  );
+  opacity: 0.55;
+}
+
+.dark .trust-card:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  box-shadow:
+    inset 0 1px 2px rgba(255, 255, 255, 0.25),
+    inset 0 -8px 20px rgba(246, 242, 60, 0.16),
+    0 0 0 1px rgba(246, 242, 60, 0.22),
+    0 16px 44px rgba(0, 0, 0, 0.65);
+}
+
+.dark .trust-stage[data-sequence="on"] .trust-drop {
+  border-color: rgba(255, 255, 255, 0.25);
+  background: radial-gradient(
+    120% 120% at 32% 26%,
+    rgba(255, 255, 255, 0.45),
+    rgba(30, 36, 52, 0.75) 42%,
+    rgba(14, 16, 23, 0.9) 100%
+  );
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.7),
+    inset 0 -10px 22px rgba(255, 255, 255, 0.15);
+}
+
+.dark .trust-surface {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+  background:
+    radial-gradient(120% 95% at 72% 28%, rgba(246, 242, 60, 0.08), transparent 55%),
+    linear-gradient(158deg, rgba(26, 30, 44, 0.85) 0%, rgba(18, 20, 29, 0.85) 55%, rgba(14, 16, 23, 0.95) 100%) !important;
+  box-shadow: 0 -26px 70px rgba(0, 0, 0, 0.6), 0 40px 90px rgba(0, 0, 0, 0.7) !important;
+}
+
+.dark .trust-strip {
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  background: rgba(18, 20, 29, 0.75) !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 18px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
 /* ---------------------------------------------------------------------------
    Projects hero — two materials.
 
@@ -569,6 +756,48 @@ body:has(.hero-stage) .site-nav {
      ink — is close enough that no guard is needed. */
   .pd-ghost-count {
     -webkit-text-stroke: 1px rgba(17, 17, 17, 0.08);
+  }
+
+  /* --- Dark mode overrides for glass-card & projects deck --- */
+  .dark .glass-card {
+    border-color: rgba(255, 255, 255, 0.08);
+    background:
+      linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.05),
+        rgba(255, 255, 255, 0.01) 60%
+      ), rgba(18, 20, 29, 0.72);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.1),
+      0 12px 32px rgba(0, 0, 0, 0.45);
+  }
+
+  .dark .glass-card:hover {
+    border-color: rgba(255, 255, 255, 0.18);
+    box-shadow:
+      inset 0 1px 0 rgba(255, 255, 255, 0.15),
+      0 18px 42px rgba(0, 0, 0, 0.55);
+  }
+
+  .dark .pd-card {
+    background: rgba(18, 20, 29, 0.72);
+    border-color: rgba(255, 255, 255, 0.1);
+    box-shadow:
+      0 10px 28px rgba(0, 0, 0, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  }
+
+  .dark .pd-card.is-active {
+    background: rgba(26, 30, 44, 0.94);
+    border-color: rgba(246, 242, 60, 0.45);
+    box-shadow:
+      0 24px 60px rgba(0, 0, 0, 0.65),
+      inset 0 1px 0 rgba(255, 255, 255, 0.18),
+      0 0 24px rgba(246, 242, 60, 0.12);
+  }
+
+  .dark .pd-ghost-count {
+    -webkit-text-stroke: 1px rgba(255, 255, 255, 0.06);
   }
 
   /* ── case study: the product shot ──────────────────────────── */

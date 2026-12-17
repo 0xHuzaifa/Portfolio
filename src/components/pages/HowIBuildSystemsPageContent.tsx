@@ -12,9 +12,9 @@ export function HowIBuildSystemsPageContent() {
   return (
     <RevealContainer className="mx-auto w-full max-w-6xl space-y-8 px-4 py-16 md:px-6">
       <section className="relative overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-6 md:p-8">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,hsla(227,68%,55%,0.18),transparent_40%),radial-gradient(circle_at_bottom_right,hsla(30,71%,55%,0.12),transparent_34%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.16),transparent_40%),radial-gradient(circle_at_bottom_right,rgba(246,242,60,0.08),transparent_34%)]" />
         <div className="relative">
-          <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--primary))]">
+          <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--primary))] font-bold">
             Process
           </p>
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold leading-tight text-[hsl(var(--foreground))]">

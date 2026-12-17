@@ -55,7 +55,7 @@ const SCROLL_LENGTH = "+=420%";
  * A registry rather than a ref or a context: the timeline is a plain module
  * with no React knowledge, and this keeps it that way.
  */
-export type LaptopDrawer = (progress: number) => void;
+export type LaptopDrawer = (progress: number | null) => void;
 
 const laptopDrawers = new Set<LaptopDrawer>();
 
@@ -71,7 +71,7 @@ const laptopDrawers = new Set<LaptopDrawer>();
  */
 let laptopProgress: number | null = null;
 
-function pushLaptop(progress: number) {
+function pushLaptop(progress: number | null) {
   laptopProgress = progress;
   for (const draw of laptopDrawers) draw(progress);
 }
@@ -241,9 +241,9 @@ export function featuredSequence(section: HTMLElement) {
       }
 
       return () => {
-        // Back to "nothing is driving it", so a later mount without a sequence
-        // (a resize down to mobile) gets the lit static frame again.
-        laptopProgress = null;
+        // Back to "nothing is driving it", so a later mount or resize down to
+        // mobile clears the canvas and shows the lit static frame again.
+        pushLaptop(null);
         tl.scrollTrigger?.kill();
         tl.kill();
       };
