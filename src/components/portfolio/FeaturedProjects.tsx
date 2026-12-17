@@ -156,7 +156,7 @@ export function FeaturedProjects() {
           Systems I&rsquo;ve
           <br />
           Built &amp; Shipped
-          <span className="text-[hsl(var(--yellow))]">.</span>
+          <span className="text-[hsl(var(--yellow-ink))]">.</span>
         </h2>
 
         <p className="fp-head mt-5 text-[17px] leading-[1.5] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(272*var(--s))] lg:mt-0 lg:w-[calc(430*var(--s))] lg:text-[calc(16*var(--s))] lg:leading-[calc(24*var(--s))]">
@@ -172,7 +172,7 @@ export function FeaturedProjects() {
 
         {/* ---------- featured project detail ---------- */}
         <div className="mt-12 lg:mt-0">
-          <div className="fp-detail text-[64px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow))] drop-shadow-[0_0_20px_rgba(246,242,60,0.2)] lg:absolute lg:left-[calc(830*var(--s))] lg:top-[calc(148*var(--s))] lg:text-[calc(92*var(--s))]">
+          <div className="fp-detail text-[64px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow-ink))] drop-shadow-[0_0_20px_rgba(246,242,60,0.2)] lg:absolute lg:left-[calc(830*var(--s))] lg:top-[calc(148*var(--s))] lg:text-[calc(92*var(--s))]">
             {featured.index}
           </div>
 
@@ -199,7 +199,7 @@ export function FeaturedProjects() {
                 className={`flex flex-col justify-between rounded-[16px] p-[16px] ${glass} lg:flex-1 lg:rounded-[calc(16*var(--s))] lg:p-[calc(14*var(--s))]`}
               >
                 <Icon
-                  className="h-[24px] w-[24px] text-[hsl(var(--yellow))] drop-shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
+                  className="h-[24px] w-[24px] text-[hsl(var(--yellow-ink))] drop-shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
                   strokeWidth={2}
                 />
                 <div className="mt-4 lg:mt-0">
@@ -289,7 +289,7 @@ export function FeaturedProjects() {
                   the card) and the link is flowed, not pinned, so a longer
                   title can never ride over it. */}
               <div className="relative z-10 lg:w-[calc(288*var(--s))]">
-                <div className="text-[48px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow))]/35 lg:text-[calc(32*var(--s))]">
+                <div className="text-[48px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow-ink))]/35 lg:text-[calc(32*var(--s))]">
                   {project.index}
                 </div>
                 <Eyebrow
@@ -309,7 +309,7 @@ export function FeaturedProjects() {
 
               <Link
                 href={project.href}
-                className="relative z-10 mt-5 inline-flex items-center gap-[9px] text-[15px] font-bold text-[hsl(var(--foreground))] transition-all duration-200 hover:translate-x-[3px] hover:text-[hsl(var(--yellow))] lg:mt-auto lg:pt-[calc(6*var(--s))] lg:text-[calc(13*var(--s))]"
+                className="relative z-10 mt-5 inline-flex items-center gap-[9px] text-[15px] font-bold text-[hsl(var(--foreground))] transition-all duration-200 hover:translate-x-[3px] hover:text-[hsl(var(--yellow-ink))] lg:mt-auto lg:pt-[calc(6*var(--s))] lg:text-[calc(13*var(--s))]"
               >
                 View Project
                 <ArrowRight className="h-[16px] w-[16px] lg:h-[calc(14*var(--s))] lg:w-[calc(14*var(--s))]" />

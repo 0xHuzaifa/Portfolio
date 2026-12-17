@@ -83,7 +83,7 @@ export function SocialProof() {
             key={label}
             className="flex flex-col gap-2 rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 p-4"
           >
-            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+            <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
               <Icon className="h-4 w-4" />
             </span>
             <p className="text-2xl font-bold text-[hsl(var(--foreground))]">
@@ -104,7 +104,7 @@ export function SocialProof() {
             className="flex flex-col gap-3 rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 p-4 sm:flex-row sm:items-start sm:gap-4"
           >
             {/* Company initial */}
-            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-sm font-bold text-[hsl(var(--primary))]">
+            <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-sm font-bold text-[hsl(var(--yellow-ink))]">
               {signal.company[0]}
             </span>
 

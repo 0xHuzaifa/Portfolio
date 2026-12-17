@@ -208,7 +208,7 @@ export function HowIThink() {
 
         <h2 className="hit-head mt-6 text-[clamp(3rem,15vw,110px)] font-extrabold uppercase leading-[0.9] tracking-[-0.03em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(62*var(--s))] lg:top-[calc(190*var(--s))] lg:z-[5] lg:mt-0 lg:text-[calc(92*var(--s))]">
           How
-          <br />I Think<span className="text-[hsl(var(--yellow))]">.</span>
+          <br />I Think<span className="text-[hsl(var(--yellow-ink))]">.</span>
         </h2>
 
         <p className="hit-head mt-6 max-w-[420px] text-[19px] leading-[1.45] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(66*var(--s))] lg:top-[calc(390*var(--s))] lg:z-[5] lg:mt-0 lg:w-[calc(300*var(--s))] lg:max-w-none lg:text-[calc(19*var(--s))]">
@@ -219,7 +219,7 @@ export function HowIThink() {
         </p>
 
         <div className="hit-quote mt-8 max-w-[420px] rounded-[24px] border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] px-[26px] pb-[28px] pt-[24px] shadow-[var(--shadow)] backdrop-blur-[22px] [transform:translateZ(0)] lg:absolute lg:left-[calc(66*var(--s))] lg:top-[calc(500*var(--s))] lg:z-[5] lg:mt-0 lg:w-[calc(280*var(--s))] lg:max-w-none lg:rounded-[calc(24*var(--s))] lg:px-[calc(26*var(--s))] lg:pb-[calc(28*var(--s))] lg:pt-[calc(24*var(--s))]">
-          <div className="font-hand h-[34px] text-[62px] font-bold leading-[0.5] text-[hsl(var(--yellow))] lg:h-[calc(34*var(--s))] lg:text-[calc(62*var(--s))]">
+          <div className="font-hand h-[34px] text-[62px] font-bold leading-[0.5] text-[hsl(var(--yellow-ink))] lg:h-[calc(34*var(--s))] lg:text-[calc(62*var(--s))]">
             &ldquo;
           </div>
           <p className="mt-[6px] text-[17px] leading-[1.55] text-[hsl(var(--foreground))] lg:mt-[calc(6*var(--s))] lg:text-[calc(18*var(--s))]">
@@ -370,7 +370,7 @@ export function HowIThink() {
                   strokeWidth={1.8}
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="mx-auto h-[30px] w-[30px] text-[hsl(var(--yellow))] lg:h-[calc(30*var(--s))] lg:w-[calc(30*var(--s))]"
+                  className="mx-auto h-[30px] w-[30px] text-[hsl(var(--yellow-ink))] lg:h-[calc(30*var(--s))] lg:w-[calc(30*var(--s))]"
                 >
                   {node.icon}
                 </svg>
@@ -400,7 +400,7 @@ export function HowIThink() {
                 strokeWidth={1.8}
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                className="h-[24px] w-[24px] flex-none text-[hsl(var(--yellow))] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
+                className="h-[24px] w-[24px] flex-none text-[hsl(var(--yellow-ink))] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
               >
                 {attr.icon}
               </svg>

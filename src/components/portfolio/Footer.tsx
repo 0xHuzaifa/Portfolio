@@ -94,7 +94,7 @@ export function Footer() {
         <div className="mt-8 flex flex-col gap-6 lg:mt-0 lg:block">
           <div className="ft-copy text-[14px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(220*var(--s))] lg:z-[3] lg:text-[calc(15*var(--s))]">
             <div>
-              &copy; {new Date().getFullYear()} <span className="text-[hsl(var(--yellow))] font-semibold">0x</span><span className="font-bold text-[hsl(var(--foreground))]">Huzaifa</span>. All rights reserved.
+              &copy; {new Date().getFullYear()} <span className="text-[hsl(var(--yellow-ink))] font-semibold">0x</span><span className="font-bold text-[hsl(var(--foreground))]">Huzaifa</span>. All rights reserved.
             </div>
             <div>Built with precision. Designed for impact.</div>
           </div>
@@ -104,7 +104,7 @@ export function Footer() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="ft-social inline-flex items-center gap-[9px] text-[14px] text-[hsl(var(--foreground))]/80 transition-colors hover:text-[hsl(var(--yellow))] lg:gap-[calc(9*var(--s))] lg:text-[calc(15*var(--s))]"
+                className="ft-social inline-flex items-center gap-[9px] text-[14px] text-[hsl(var(--foreground))]/80 transition-colors hover:text-[hsl(var(--yellow-ink))] lg:gap-[calc(9*var(--s))] lg:text-[calc(15*var(--s))]"
               >
                 <svg
                   aria-hidden="true"
@@ -114,7 +114,7 @@ export function Footer() {
                   strokeWidth={2}
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="h-[19px] w-[19px] text-[hsl(var(--yellow))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]"
+                  className="h-[19px] w-[19px] text-[hsl(var(--yellow-ink))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]"
                 >
                   {item.icon}
                 </svg>
