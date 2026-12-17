@@ -288,7 +288,7 @@ export function Capabilities() {
         </div>
 
         <h2 className="cap-head mt-6 text-[clamp(2.5rem,11vw,80px)] font-extrabold leading-none tracking-[-0.03em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(56*var(--s))] lg:top-[calc(165*var(--s))] lg:z-[5] lg:mt-0 lg:text-[calc(70*var(--s))]">
-          Capabilities<span className="text-[hsl(var(--yellow))]">.</span>
+          Capabilities<span className="text-[hsl(var(--yellow-ink))]">.</span>
         </h2>
 
         <p className="cap-head mt-6 max-w-[460px] text-[18px] leading-[1.5] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(62*var(--s))] lg:top-[calc(268*var(--s))] lg:z-[5] lg:mt-0 lg:w-[calc(400*var(--s))] lg:max-w-none lg:text-[calc(18*var(--s))]">
@@ -356,7 +356,7 @@ export function Capabilities() {
                 </Glyph>
               </span>
 
-              <span className="cap-card-n absolute right-[24px] top-[22px] font-data text-[18px] font-bold text-[hsl(var(--yellow))]/35 lg:right-[calc(24*var(--s))] lg:top-[calc(22*var(--s))] lg:text-[calc(18*var(--s))]">
+              <span className="cap-card-n absolute right-[24px] top-[22px] font-data text-[18px] font-bold text-[hsl(var(--yellow-ink))]/35 lg:right-[calc(24*var(--s))] lg:top-[calc(22*var(--s))] lg:text-[calc(18*var(--s))]">
                 {card.n}
               </span>
 
@@ -384,7 +384,7 @@ export function Capabilities() {
               <Link
                 href="/services"
                 aria-label={`${card.title.join(" ")} — learn more`}
-                className="cap-link mt-5 flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[var(--border-hairline)] text-[hsl(var(--foreground))] transition-all duration-200 hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow))] lg:absolute lg:bottom-[calc(18*var(--s))] lg:right-[calc(18*var(--s))] lg:mt-0 lg:h-[calc(38*var(--s))] lg:w-[calc(38*var(--s))]"
+                className="cap-link mt-5 flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[var(--border-hairline)] text-[hsl(var(--foreground))] transition-all duration-200 hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow-ink))] lg:absolute lg:bottom-[calc(18*var(--s))] lg:right-[calc(18*var(--s))] lg:mt-0 lg:h-[calc(38*var(--s))] lg:w-[calc(38*var(--s))]"
               >
                 <Glyph
                   width={2}
@@ -402,7 +402,7 @@ export function Capabilities() {
           className={`cap-strip mt-10 flex flex-wrap items-center justify-center gap-x-8 gap-y-5 px-[28px] py-[24px] ${panel} lg:absolute lg:left-[calc(48*var(--s))] lg:top-[calc(730*var(--s))] lg:z-[4] lg:mt-0 lg:h-[calc(110*var(--s))] lg:w-[calc(1006*var(--s))] lg:flex-nowrap lg:justify-between lg:gap-0 lg:rounded-[calc(26*var(--s))] lg:px-[calc(44*var(--s))] lg:py-0`}
         >
           <div className="cap-strip-item">
-            <div className="text-[15px] font-extrabold tracking-[-0.01em] text-[hsl(var(--yellow))] lg:text-[calc(16*var(--s))]">
+            <div className="text-[15px] font-extrabold tracking-[-0.01em] text-[hsl(var(--yellow-ink))] lg:text-[calc(16*var(--s))]">
               BUILT FOR
             </div>
             <div className="mt-[8px] h-[3px] w-[34px] rounded-[2px] bg-[hsl(var(--yellow))] lg:mt-[calc(8*var(--s))] lg:w-[calc(34*var(--s))]" />
@@ -412,7 +412,7 @@ export function Capabilities() {
               key={item.label.join(" ")}
               className="cap-strip-item inline-flex items-center gap-[12px] text-[14px] font-semibold text-[hsl(var(--foreground))] lg:gap-[calc(12*var(--s))] lg:text-[calc(15*var(--s))]"
             >
-              <Glyph className="h-[20px] w-[20px] flex-none text-[hsl(var(--yellow))] lg:h-[calc(22*var(--s))] lg:w-[calc(22*var(--s))]">
+              <Glyph className="h-[20px] w-[20px] flex-none text-[hsl(var(--yellow-ink))] lg:h-[calc(22*var(--s))] lg:w-[calc(22*var(--s))]">
                 {item.icon}
               </Glyph>
               <span className="lg:leading-[1.25]">
@@ -443,7 +443,7 @@ export function Capabilities() {
           </span>
           <p className="max-w-[280px] text-[15px] leading-[1.45] text-[hsl(var(--foreground))] lg:max-w-[calc(280*var(--s))] lg:text-[calc(16*var(--s))]">
             I build systems that don&rsquo;t just work — they scale, adapt, and
-            create <strong className="font-extrabold text-[hsl(var(--yellow))]">real value.</strong>
+            create <strong className="font-extrabold text-[hsl(var(--yellow-ink))]">real value.</strong>
           </p>
           <div
             aria-hidden="true"

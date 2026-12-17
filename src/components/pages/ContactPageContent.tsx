@@ -50,10 +50,10 @@ const inputClasses =
   "w-full rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-card)] px-4 py-3 text-[15px] text-[hsl(var(--foreground))] outline-none transition-all duration-200 placeholder:text-[hsl(var(--text-muted))] focus:border-[hsl(var(--yellow))] focus:shadow-[0_0_0_3px_rgba(246,242,60,0.25)] disabled:cursor-not-allowed disabled:opacity-70";
 
 const LABEL =
-  "mb-2 block font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow))]";
+  "mb-2 block font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow-ink))]";
 
 const LINK_ROW =
-  "flex items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-card)] px-4 py-3 text-[15px] text-[hsl(var(--foreground))] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow))]";
+  "flex items-center gap-3 rounded-xl border border-[var(--border-hairline)] bg-[var(--surface-card)] px-4 py-3 text-[15px] text-[hsl(var(--foreground))] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow-ink))]";
 
 const steps = [
   { step: "01", text: "You send a brief — workflow, problem, or rough idea." },
@@ -160,7 +160,7 @@ export function ContactPageContent() {
 
           <h1 className="mt-6 max-w-4xl text-[clamp(2.25rem,6vw,60px)] font-extrabold leading-[1.06] tracking-[-0.035em] text-[hsl(var(--foreground))]">
             Tell me what you&rsquo;re building
-            <span className="text-[hsl(var(--yellow))]">.</span>
+            <span className="text-[hsl(var(--yellow-ink))]">.</span>
           </h1>
 
           <p className="mt-6 max-w-2xl text-[17px] leading-[1.65] text-[hsl(var(--text-secondary))] md:text-[18px]">
@@ -208,7 +208,7 @@ export function ContactPageContent() {
                 <button
                   type="button"
                   onClick={() => setSubmitted(false)}
-                  className="mt-6 inline-flex items-center gap-2 rounded-full border border-[var(--border-hairline)] bg-[var(--surface-card)] px-6 py-3 text-[14px] font-bold text-[hsl(var(--foreground))] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow))]"
+                  className="mt-6 inline-flex items-center gap-2 rounded-full border border-[var(--border-hairline)] bg-[var(--surface-card)] px-6 py-3 text-[14px] font-bold text-[hsl(var(--foreground))] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow-ink))]"
                 >
                   Send another message
                 </button>
@@ -322,7 +322,7 @@ export function ContactPageContent() {
               <div className="mt-5 space-y-3">
                 <a href="mailto:huzaifa.rb00@gmail.com" className={LINK_ROW}>
                   <Mail
-                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
+                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow-ink))]"
                     strokeWidth={1.9}
                     aria-hidden="true"
                   />
@@ -330,7 +330,7 @@ export function ContactPageContent() {
                 </a>
                 <a href="tel:+923322687775" className={LINK_ROW}>
                   <Phone
-                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
+                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow-ink))]"
                     strokeWidth={1.9}
                     aria-hidden="true"
                   />
@@ -343,7 +343,7 @@ export function ContactPageContent() {
                   className={LINK_ROW}
                 >
                   <Linkedin
-                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
+                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow-ink))]"
                     strokeWidth={1.9}
                     aria-hidden="true"
                   />
@@ -356,7 +356,7 @@ export function ContactPageContent() {
                   className={LINK_ROW}
                 >
                   <Github
-                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
+                    className="h-[17px] w-[17px] flex-none text-[hsl(var(--yellow-ink))]"
                     strokeWidth={1.9}
                     aria-hidden="true"
                   />
@@ -366,7 +366,7 @@ export function ContactPageContent() {
             </section>
 
             <section data-reveal className={`${BAND} p-6 md:p-7`}>
-              <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow))]">
+              <p className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow-ink))]">
                 What to expect
               </p>
               <ol className="mt-5 space-y-4">
@@ -402,7 +402,7 @@ export function ContactPageContent() {
                 Prefer to see the work first?{" "}
                 <a
                   href="/systems"
-                  className="font-bold text-[hsl(var(--foreground))] underline decoration-[hsl(var(--yellow))] decoration-2 underline-offset-4 transition-colors hover:text-[hsl(var(--yellow))]"
+                  className="font-bold text-[hsl(var(--foreground))] underline decoration-[hsl(var(--yellow))] decoration-2 underline-offset-4 transition-colors hover:text-[hsl(var(--yellow-ink))]"
                 >
                   Browse the projects
                 </a>

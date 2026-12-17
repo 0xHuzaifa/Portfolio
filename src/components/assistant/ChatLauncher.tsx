@@ -21,7 +21,7 @@ export function ChatLauncher() {
       {open && (
         <div className="fixed bottom-21 right-5 z-50 flex h-[min(70vh,34rem)] w-[min(calc(100vw-2.5rem),24rem)] flex-col overflow-hidden rounded-2xl border border-[var(--border-hairline)] bg-[var(--surface-card)] shadow-2xl shadow-black/80 backdrop-blur-xl">
           <div className="flex items-center gap-2 border-b border-[var(--border-hairline)] bg-[var(--surface-glass)] px-4 py-3">
-            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[hsl(var(--yellow))]/15 text-[hsl(var(--yellow))]">
+            <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[hsl(var(--yellow))]/15 text-[hsl(var(--yellow-ink))]">
               <Bot className="h-4 w-4" />
             </span>
             <div>

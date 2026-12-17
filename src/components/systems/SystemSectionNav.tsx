@@ -96,7 +96,7 @@ export function SystemSectionNav({ sections }: { sections: SystemSection[] }) {
                   aria-current={on ? "true" : undefined}
                   className={`inline-flex items-center gap-[10px] whitespace-nowrap border-b-2 px-2 py-[18px] text-[14px] font-semibold tracking-[0.02em] transition-colors duration-200 md:py-[20px] ${
                     on
-                      ? "border-[hsl(var(--yellow))] border-b-3 text-[hsl(var(--yellow))]"
+                      ? "border-[hsl(var(--yellow-ink))] border-b-3 text-[hsl(var(--yellow-ink))]"
                       : "border-transparent text-[hsl(var(--text-muted))] hover:text-[hsl(var(--foreground))]"
                   }`}
                 >

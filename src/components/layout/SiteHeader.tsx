@@ -24,10 +24,7 @@ export function SiteHeader() {
   }, [pathname]);
 
   return (
-    <header
-      style={stageStyle}
-      className="fixed inset-x-0 top-0 z-50 border-b border-[var(--border-hairline)]/60 bg-[hsl(var(--background))]/80 backdrop-blur-lg transition-colors duration-300"
-    >
+    <header style={stageStyle} className="fixed inset-x-0 top-0 z-50">
       <div
         style={scale}
         className="site-nav mx-auto flex h-[88px] items-center justify-between px-6 md:px-11 lg:h-[calc(88*var(--s))] lg:w-[calc(1620*var(--s))] lg:px-[calc(44*var(--s))]"
@@ -37,7 +34,7 @@ export function SiteHeader() {
           className="text-xl tracking-[-0.02em] md:text-2xl lg:text-[calc(28*var(--s))]"
           aria-label="Home"
         >
-          <span className="font-semibold text-[hsl(var(--yellow))]">0x</span>
+          <span className="font-semibold text-[hsl(var(--yellow-ink))]">0x</span>
           <span className="font-extrabold text-[hsl(var(--foreground))]">HUZAIFA</span>
         </Link>
 
@@ -65,7 +62,7 @@ export function SiteHeader() {
                     className={cn(
                       "text-[15px] font-semibold tracking-[0.02em] transition-all duration-200 lg:text-[calc(18*var(--s))]",
                       active
-                        ? "text-[hsl(var(--yellow))] drop-shadow-[0_0_12px_rgba(246,242,60,0.3)]"
+                        ? "text-[hsl(var(--yellow-ink))] drop-shadow-[0_0_12px_rgba(246,242,60,0.3)]"
                         : "text-[hsl(var(--foreground))]/70 hover:text-[hsl(var(--foreground))]",
                     )}
                   >
@@ -123,7 +120,7 @@ export function SiteHeader() {
                 className={cn(
                   "block rounded-2xl px-4 py-3 text-sm font-semibold tracking-[0.02em] transition-colors",
                   active
-                    ? "bg-[hsl(var(--yellow))]/15 text-[hsl(var(--yellow))]"
+                    ? "bg-[hsl(var(--yellow))]/15 text-[hsl(var(--yellow-ink))]"
                     : "text-[hsl(var(--foreground))] hover:bg-[var(--ink-a04)]",
                 )}
               >

@@ -87,7 +87,7 @@ export function ProjectCard({
               {...(external
                 ? { target: "_blank", rel: "noreferrer" }
                 : undefined)}
-              className="transition-colors duration-200 hover:text-[hsl(var(--yellow))]"
+              className="transition-colors duration-200 hover:text-[hsl(var(--yellow-ink))]"
             >
               {project.title}
             </Link>
@@ -121,7 +121,7 @@ export function ProjectCard({
             {...(external
               ? { target: "_blank", rel: "noreferrer" }
               : undefined)}
-            className="mt-auto inline-flex w-fit items-center gap-[10px] pt-5 text-[15px] font-bold text-[hsl(var(--foreground))] transition-colors duration-200 hover:text-[hsl(var(--yellow))]"
+            className="mt-auto inline-flex w-fit items-center gap-[10px] pt-5 text-[15px] font-bold text-[hsl(var(--foreground))] transition-colors duration-200 hover:text-[hsl(var(--yellow-ink))]"
           >
             {label}
             <ArrowRight className="h-[16px] w-[16px]" strokeWidth={2.2} />

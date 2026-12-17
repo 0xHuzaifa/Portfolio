@@ -23,10 +23,11 @@
     --beige-3: 41 24% 77%; /* #D2C9B5 deepest warm neutral */
     --ink-1: 0 0% 7%; /* #111111 */
     --ink-2: 0 0% 33%; /* #555555 */
-    --ink-3: 37 7% 51%; /* #8A8378 */
+    --ink-3: 37 10% 38%; /* #6B6458 */
     --paper: 0 0% 100%;
     --yellow: 59 91% 60%; /* #F6F23C — primary brand yellow */
     --yellow-deep: 59 72% 50%; /* #DCD824 pressed */
+    --yellow-ink: 42 94% 25%; /* #7C5904 — high-contrast gold ink for light surfaces */
 
     /* --- Semantic Tokens --- */
     --background-primary: var(--beige-1);
@@ -131,6 +132,7 @@
     /* --- 10% Accent Layer: Yellow Primary & Subtle Blue Secondary --- */
     --yellow: 54 98% 54%; /* #FCEE0A primary luminous yellow */
     --yellow-deep: 50 100% 46%; /* #EAB308 pressed yellow */
+    --yellow-ink: var(--yellow);
     --accent-yellow: var(--yellow);
     --accent-yellow-hover: var(--yellow-deep);
     --accent-yellow-text: 0 0% 7%; /* Black text on yellow for AAA contrast */

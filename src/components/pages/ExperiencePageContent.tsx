@@ -18,7 +18,7 @@ export function ExperiencePageContent() {
       <section className="relative overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-6 md:p-8">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.16),transparent_40%),radial-gradient(circle_at_bottom_right,rgba(246,242,60,0.08),transparent_34%)]" />
         <div className="relative">
-          <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--primary))] font-bold">
+          <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--yellow-ink))] font-bold">
             Experience
           </p>
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold leading-tight text-[hsl(var(--foreground))]">
@@ -38,7 +38,7 @@ export function ExperiencePageContent() {
                 key={stat.label}
                 className="rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 p-4"
               >
-                <p className="text-2xl font-semibold text-[hsl(var(--primary))]">
+                <p className="text-2xl font-semibold text-[hsl(var(--yellow-ink))]">
                   {stat.value}
                 </p>
                 <p className="mt-1 text-xs leading-5 text-[hsl(var(--muted-foreground))]">
@@ -61,7 +61,7 @@ export function ExperiencePageContent() {
             <div className="flex flex-col gap-5 lg:flex-row lg:items-start lg:justify-between">
               <div className="max-w-2xl">
                 <div className="flex flex-wrap items-center gap-3">
-                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+                  <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
                     <BriefcaseBusiness className="h-5 w-5" />
                   </span>
                   {item.current && (
@@ -108,7 +108,7 @@ export function ExperiencePageContent() {
                   className="flex gap-3 rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 p-4"
                 >
                   <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center">
-                    <TrendingUp className="h-3.5 w-3.5 text-[hsl(var(--primary))]/60" />
+                    <TrendingUp className="h-3.5 w-3.5 text-[hsl(var(--yellow-ink))]/60" />
                   </span>
                   <p className="text-sm leading-7 text-[hsl(var(--muted-foreground))]">
                     {highlight}
@@ -128,7 +128,7 @@ export function ExperiencePageContent() {
                     key={system.slug}
                     href={`/systems/${system.slug}`}
                     tabTitle={`${system.label}.tsx`}
-                    className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--primary))]/30 bg-[hsl(var(--primary))]/8 px-3 py-1 text-xs font-medium text-[hsl(var(--primary))] transition-colors hover:border-[hsl(var(--primary))]/50 hover:bg-[hsl(var(--primary))]/14"
+                    className="inline-flex items-center gap-1.5 rounded-full border border-[hsl(var(--primary))]/30 bg-[hsl(var(--primary))]/8 px-3 py-1 text-xs font-medium text-[hsl(var(--yellow-ink))] transition-colors hover:border-[hsl(var(--primary))]/50 hover:bg-[hsl(var(--primary))]/14"
                   >
                     {system.label}
                     <ArrowUpRight className="h-3 w-3" />
@@ -142,7 +142,7 @@ export function ExperiencePageContent() {
 
       {/* CTA */}
       <section className="rounded-2xl border border-[hsl(var(--primary))]/20 bg-[linear-gradient(135deg,hsla(227,68%,55%,0.14),transparent_45%),hsl(var(--card))] p-6 md:p-8">
-        <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--primary))]">
+        <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--yellow-ink))]">
           Next step
         </p>
         <h2 className="mt-3 max-w-xl text-3xl font-semibold text-[hsl(var(--foreground))]">

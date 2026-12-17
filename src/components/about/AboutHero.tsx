@@ -86,7 +86,7 @@ export function AboutHero() {
             systems teams
             <br />
             actually{" "}
-            <span className="text-[hsl(var(--yellow))]">live in.</span>
+            <span className="text-[hsl(var(--yellow-ink))]">live in.</span>
           </h1>
 
           <div className="ah-head-rule mt-8 h-px w-[240px] origin-left bg-[var(--border-hairline)] lg:mt-[calc(45*var(--s))] lg:w-[calc(390*var(--s))]" />

@@ -145,11 +145,11 @@ export function Hero() {
               FULL-STACK DEVELOPER (MERN/PERN)
             </p>
             <h1 className="hero-left mt-[22px] text-[clamp(2.75rem,11vw,62px)] font-extrabold leading-[1.03] tracking-[-0.03em] text-[hsl(var(--foreground))] lg:mt-[calc(19*var(--s))] lg:text-[calc(62*var(--s))]">
-              I Build<span className="text-[hsl(var(--yellow-deep))]">.</span>
+              I Build<span className="text-[hsl(var(--yellow-ink))]">.</span>
               <br />
-              Ship<span className="text-[hsl(var(--yellow-deep))]">.</span>
+              Ship<span className="text-[hsl(var(--yellow-ink))]">.</span>
               <br />
-              Scale<span className="text-[hsl(var(--yellow-deep))]">.</span>
+              Scale<span className="text-[hsl(var(--yellow-ink))]">.</span>
             </h1>
             <p className="hero-support mt-[26px] max-w-[300px] text-[16px] leading-[1.56] text-[hsl(var(--text-secondary))] lg:mt-[calc(20*var(--s))] lg:max-w-[calc(285*var(--s))] lg:text-[calc(16*var(--s))]">
               I build production-grade web systems with clean architecture,
@@ -248,7 +248,7 @@ export function Hero() {
           <div className="hero-right lg:absolute lg:left-[calc(1319*var(--s))] lg:top-[calc(618*var(--s))] lg:w-[calc(255*var(--s))]">
             <p className="text-[20px] leading-[1.5] text-[hsl(var(--foreground))] lg:text-[calc(20*var(--s))]">
               Turning ideas into powerful{" "}
-              <strong className="font-bold text-[hsl(var(--yellow))]">digital products</strong> that
+              <strong className="font-bold text-[hsl(var(--yellow-ink))]">digital products</strong> that
               create <strong className="font-bold text-[hsl(var(--foreground))]">real impact.</strong>
             </p>
             <div className="mt-[18px] h-[5px] w-[55px] rounded-[2px] bg-[hsl(var(--yellow))] shadow-[0_0_12px_rgba(246,242,60,0.35)] lg:mt-[calc(11*var(--s))] lg:h-[calc(5*var(--s))] lg:w-[calc(55*var(--s))] lg:rounded-[calc(2*var(--s))]" />
@@ -265,7 +265,7 @@ export function Hero() {
               >
                 <span className="flex h-[50px] w-[50px] flex-none items-center justify-center rounded-[12px] border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] shadow-inner lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))] lg:rounded-[calc(12*var(--s))]">
                   <Icon
-                    className="h-[24px] w-[24px] text-[hsl(var(--yellow))] drop-shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
+                    className="h-[24px] w-[24px] text-[hsl(var(--yellow-ink))] drop-shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
                     strokeWidth={2.1}
                   />
                 </span>

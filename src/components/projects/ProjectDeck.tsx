@@ -194,7 +194,7 @@ function DeckCard({
         }`}
       >
         <span className="mb-[20px] flex items-center justify-between">
-          <span className="font-data text-[11px] font-semibold tracking-[0.14em] text-[hsl(var(--yellow))]/60">
+          <span className="font-data text-[11px] font-semibold tracking-[0.14em] text-[hsl(var(--yellow-ink))]/60">
             {String(index + 1).padStart(2, "0")}
           </span>
           <span className="rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[10px] py-[3px] font-data text-[10px] font-semibold uppercase tracking-[0.12em] text-[hsl(var(--foreground))]/70">

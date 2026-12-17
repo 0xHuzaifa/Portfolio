@@ -47,7 +47,7 @@ export function SystemShots({
               onClick={() => setPage((n) => n - 1)}
               disabled={page === 0}
               aria-label="Previous screenshots"
-              className="flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[var(--border-hairline)] text-[hsl(var(--foreground))] transition-all duration-200 hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow))] disabled:pointer-events-none disabled:opacity-35"
+              className="flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[var(--border-hairline)] text-[hsl(var(--foreground))] transition-all duration-200 hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow-ink))] disabled:pointer-events-none disabled:opacity-35"
             >
               <ArrowLeft className="h-[17px] w-[17px]" strokeWidth={1.9} />
             </button>

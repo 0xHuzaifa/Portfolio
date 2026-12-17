@@ -129,7 +129,7 @@ export function FinalCta() {
             <span key={line} className="fc-line block">
               {i === headline.length - 1 ? (
                 <>
-                  <span className="text-[hsl(var(--yellow))]">{line}</span>.
+                  <span className="text-[hsl(var(--yellow-ink))]">{line}</span>.
                 </>
               ) : (
                 line
@@ -155,7 +155,7 @@ export function FinalCta() {
           <span className="text-[21px] font-extrabold tracking-[-0.01em] text-[#111111] lg:text-[calc(23*var(--s))]">
             Book a Strategy Call
           </span>
-          <span className="fc-cta-orb ml-auto flex h-[64px] w-[64px] flex-none items-center justify-center rounded-full bg-[#111111] text-[hsl(var(--yellow))] shadow-[0_4px_14px_rgba(0,0,0,0.25)] lg:h-[calc(66*var(--s))] lg:w-[calc(66*var(--s))]">
+          <span className="fc-cta-orb ml-auto flex h-[64px] w-[64px] flex-none items-center justify-center rounded-full bg-[#111111] text-[hsl(var(--yellow-ink))] shadow-[0_4px_14px_rgba(0,0,0,0.25)] lg:h-[calc(66*var(--s))] lg:w-[calc(66*var(--s))]">
             <Glyph className="h-[26px] w-[26px] lg:h-[calc(30*var(--s))] lg:w-[calc(30*var(--s))]">
               <path d="M7 17L17 7M8 7h9v9" />
             </Glyph>
@@ -164,7 +164,7 @@ export function FinalCta() {
 
         {/* email line — design 74,1014 + 120,1046 */}
         <div className="fc-email mt-8 flex items-center gap-[12px] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(74*var(--s))] lg:top-[calc(645*var(--s))] lg:z-[5] lg:mt-0 lg:gap-[calc(12*var(--s))]">
-          <Glyph className="h-[18px] w-[18px] text-[hsl(var(--yellow))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]">
+          <Glyph className="h-[18px] w-[18px] text-[hsl(var(--yellow-ink))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]">
             <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
           </Glyph>
           <span className="text-[15px] lg:text-[calc(17*var(--s))]">
@@ -176,7 +176,7 @@ export function FinalCta() {
             it. */}
         <a
           href="mailto:huzaifa.rb00@gmail.com"
-          className="fc-mail relative mt-2 inline-block pb-[3px] text-[18px] font-bold text-[hsl(var(--foreground))] transition-all hover:text-[hsl(var(--yellow))] lg:absolute lg:left-[calc(120*var(--s))] lg:top-[calc(672*var(--s))] lg:z-[5] lg:mt-0 lg:text-[calc(20*var(--s))]"
+          className="fc-mail relative mt-2 inline-block pb-[3px] text-[18px] font-bold text-[hsl(var(--foreground))] transition-all hover:text-[hsl(var(--yellow-ink))] lg:absolute lg:left-[calc(120*var(--s))] lg:top-[calc(672*var(--s))] lg:z-[5] lg:mt-0 lg:text-[calc(20*var(--s))]"
         >
           huzaifa.rb00@gmail.com
           <span
@@ -223,7 +223,7 @@ export function FinalCta() {
               key={item.title}
               className="fc-assure-item flex items-center gap-[16px] lg:flex-1 lg:gap-[calc(16*var(--s))] lg:px-[calc(26*var(--s))]"
             >
-              <span className="flex h-[46px] w-[46px] flex-none items-center justify-center rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] text-[hsl(var(--yellow))] shadow-sm lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))]">
+              <span className="flex h-[46px] w-[46px] flex-none items-center justify-center rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] text-[hsl(var(--yellow-ink))] shadow-sm lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))]">
                 <Glyph className="h-[20px] w-[20px] lg:h-[calc(22*var(--s))] lg:w-[calc(22*var(--s))]">
                   {item.icon}
                 </Glyph>

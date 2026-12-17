@@ -81,7 +81,7 @@ export function SystemStage({
 
             <h1 className="mt-6 text-[clamp(2.5rem,7vw,58px)] font-extrabold leading-[1.05] tracking-[-0.035em] text-[hsl(var(--foreground))]">
               {title}
-              <span className="text-[hsl(var(--yellow))]">.</span>
+              <span className="text-[hsl(var(--yellow-ink))]">.</span>
             </h1>
 
             <p className="mt-5 max-w-[520px] text-[17px] leading-[1.65] text-[hsl(var(--text-secondary))] lg:text-[18px]">
@@ -99,7 +99,7 @@ export function SystemStage({
                       className="flex items-start gap-[11px]"
                     >
                       <Icon
-                        className="mt-[3px] h-[20px] w-[20px] flex-none text-[hsl(var(--yellow))]"
+                        className="mt-[3px] h-[20px] w-[20px] flex-none text-[hsl(var(--yellow-ink))]"
                         strokeWidth={1.7}
                         aria-hidden="true"
                       />
@@ -139,7 +139,7 @@ export function SystemStage({
                     href={system.repoUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-[10px] rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[24px] py-[14px] text-[15px] font-bold text-[hsl(var(--foreground))] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow))]"
+                    className="inline-flex items-center gap-[10px] rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[24px] py-[14px] text-[15px] font-bold text-[hsl(var(--foreground))] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:border-[hsl(var(--yellow))]/60 hover:text-[hsl(var(--yellow-ink))]"
                   >
                     <Github
                       className="h-[18px] w-[18px]"

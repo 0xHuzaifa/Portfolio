@@ -124,7 +124,7 @@ export function About() {
             >
               <span
                 className={`ab-line-text block pb-[0.22em] ${
-                  i === claims.length - 1 ? "text-[hsl(var(--yellow))]" : ""
+                  i === claims.length - 1 ? "text-[hsl(var(--yellow-ink))]" : ""
                 }`}
               >
                 {claim}
@@ -140,7 +140,7 @@ export function About() {
 
         <Link
           href="/about"
-          className="ab-cta mt-8 inline-flex h-[48px] items-center gap-[12px] rounded-[14px] border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[22px] text-[15px] font-bold text-[hsl(var(--foreground))] shadow-[var(--shadow-sm)] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow))] lg:absolute lg:left-[calc(116*var(--s))] lg:top-[calc(529*var(--s))] lg:z-[5] lg:mt-0 lg:h-[calc(50*var(--s))] lg:gap-[calc(12*var(--s))] lg:rounded-[calc(14*var(--s))] lg:px-[calc(24*var(--s))] lg:text-[calc(16*var(--s))]"
+          className="ab-cta mt-8 inline-flex h-[48px] items-center gap-[12px] rounded-[14px] border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[22px] text-[15px] font-bold text-[hsl(var(--foreground))] shadow-[var(--shadow-sm)] backdrop-blur-[16px] transition-all duration-200 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow-ink))] lg:absolute lg:left-[calc(116*var(--s))] lg:top-[calc(529*var(--s))] lg:z-[5] lg:mt-0 lg:h-[calc(50*var(--s))] lg:gap-[calc(12*var(--s))] lg:rounded-[calc(14*var(--s))] lg:px-[calc(24*var(--s))] lg:text-[calc(16*var(--s))]"
         >
           Know more about me
           <Glyph
@@ -183,7 +183,7 @@ export function About() {
               Available for new opportunities
             </div>
           </div>
-          <Glyph className="h-[22px] w-[22px] flex-none text-[hsl(var(--yellow))] lg:h-[calc(26*var(--s))] lg:w-[calc(26*var(--s))]">
+          <Glyph className="h-[22px] w-[22px] flex-none text-[hsl(var(--yellow-ink))] lg:h-[calc(26*var(--s))] lg:w-[calc(26*var(--s))]">
             <circle cx="12" cy="12" r="9" />
             <path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18" />
           </Glyph>

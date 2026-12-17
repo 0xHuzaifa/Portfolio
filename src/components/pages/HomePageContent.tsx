@@ -92,7 +92,7 @@ export function HomePageContent() {
                     data-reveal
                     className="rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-6 transition-colors hover:border-[hsl(var(--primary))]/25"
                   >
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
                       <Icon className="h-5 w-5" />
                     </div>
                     <h2 className="mt-4 text-base font-semibold">
@@ -157,7 +157,7 @@ export function HomePageContent() {
               →{" "}
               <AppLink
                 href="/how-i-build-systems"
-                className="text-[hsl(var(--primary))] underline-offset-4 hover:underline"
+                className="text-[hsl(var(--yellow-ink))] underline-offset-4 hover:underline"
               >
                 How I build systems
               </AppLink>
@@ -192,7 +192,7 @@ export function HomePageContent() {
                     key={step}
                     className="flex gap-4 rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 p-4"
                   >
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--primary))]/14 font-data text-sm font-semibold text-[hsl(var(--primary))]">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--primary))]/14 font-data text-sm font-semibold text-[hsl(var(--yellow-ink))]">
                       0{index + 1}
                     </span>
                     <p className="text-sm leading-[1.7] text-[hsl(var(--muted-foreground))]">
@@ -246,7 +246,7 @@ export function HomePageContent() {
             >
               <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,hsla(30,71%,55%,0.08),transparent_55%)]" />
               <div className="relative">
-                <p className="font-data text-[11px] font-medium uppercase tracking-[0.24em] text-[hsl(var(--primary))]">
+                <p className="font-data text-[11px] font-medium uppercase tracking-[0.24em] text-[hsl(var(--yellow-ink))]">
                   Ready to build
                 </p>
                 <div className="mt-3 flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between">

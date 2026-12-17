@@ -77,7 +77,7 @@ export function Trust() {
           <div className="trust-content lg:absolute lg:inset-0">
             {/* badge — ref 103,82 · 58 tall */}
             <div className="trust-text relative inline-flex min-h-[52px] items-center gap-[10px] rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] px-[16px] py-[10px] text-[14px] font-semibold text-[hsl(var(--foreground))] shadow-[var(--shadow-sm)] backdrop-blur-[10px] sm:h-[52px] sm:gap-[12px] sm:whitespace-nowrap sm:px-[24px] sm:py-0 sm:text-[16px] lg:absolute lg:left-[calc(99*var(--s))] lg:top-[calc(74*var(--s))] lg:h-[calc(58*var(--s))] lg:gap-[calc(12*var(--s))] lg:px-[calc(24*var(--s))] lg:text-[calc(16*var(--s))]">
-              <ShieldCheck className="h-[20px] w-[20px] text-[hsl(var(--yellow))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]" />
+              <ShieldCheck className="h-[20px] w-[20px] text-[hsl(var(--yellow-ink))] lg:h-[calc(20*var(--s))] lg:w-[calc(20*var(--s))]" />
               Production systems, shipped and running
             </div>
 
@@ -85,10 +85,10 @@ export function Trust() {
             <h2 className="trust-text relative mt-7 text-[clamp(2rem,7.6vw,50px)] font-extrabold leading-[1.14] tracking-[-0.028em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(105*var(--s))] lg:top-[calc(152*var(--s))] lg:mt-0 lg:w-[calc(760*var(--s))] lg:text-[calc(50*var(--s))] lg:leading-[1.14]">
               Turning Ideas Into
               <br />
-              <span className="text-[hsl(var(--yellow))]">
+              <span className="text-[hsl(var(--yellow-ink))]">
                 Production-Ready
               </span>{" "}
-              Products<span className="text-[hsl(var(--yellow))]">.</span>
+              Products<span className="text-[hsl(var(--yellow-ink))]">.</span>
             </h2>
 
             {/* sub copy — ref cap-top 300 */}
@@ -106,12 +106,12 @@ export function Trust() {
               strokeWidth={2}
               strokeLinecap="round"
               strokeLinejoin="round"
-              className="trust-text absolute left-[calc(1322*var(--s))] top-[calc(86*var(--s))] hidden h-[calc(28*var(--s))] w-[calc(46*var(--s))] text-[hsl(var(--yellow))] lg:block"
+              className="trust-text absolute left-[calc(1322*var(--s))] top-[calc(86*var(--s))] hidden h-[calc(28*var(--s))] w-[calc(46*var(--s))] text-[hsl(var(--yellow-ink))] lg:block"
             >
               <path d="M40 6C30 4 12 6 6 20" />
               <path d="M3 12l3 9 8-5" />
             </svg>
-            <p className="trust-text font-hand absolute right-[calc(97*var(--s))] top-[calc(72*var(--s))] hidden whitespace-nowrap text-[calc(21*var(--s))] font-semibold text-[hsl(var(--yellow))] lg:block">
+            <p className="trust-text font-hand absolute right-[calc(97*var(--s))] top-[calc(72*var(--s))] hidden whitespace-nowrap text-[calc(21*var(--s))] font-semibold text-[hsl(var(--yellow-ink))] lg:block">
               Real impact, not just code.
             </p>
 
@@ -148,7 +148,7 @@ export function Trust() {
             <div
               className={`trust-strip relative mt-10 flex flex-wrap items-center justify-center gap-x-6 gap-y-4 rounded-[20px] px-6 py-6 ${stripFace} text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(48*var(--s))] lg:top-[calc(424*var(--s))] lg:mt-0 lg:h-[calc(96*var(--s))] lg:w-[calc(1568*var(--s))] lg:flex-nowrap lg:justify-between lg:gap-0 lg:rounded-[calc(24*var(--s))] lg:px-[calc(44*var(--s))] lg:py-0`}
             >
-              <span className="text-[16px] font-extrabold tracking-[-0.01em] text-[hsl(var(--yellow))] lg:text-[calc(16*var(--s))]">
+              <span className="text-[16px] font-extrabold tracking-[-0.01em] text-[hsl(var(--yellow-ink))] lg:text-[calc(16*var(--s))]">
                 Trusted for
               </span>
               {trustedFor.map(({ icon: Icon, label }) => (
@@ -157,7 +157,7 @@ export function Trust() {
                   className="inline-flex items-center gap-[10px] whitespace-nowrap text-[15px] font-semibold text-[hsl(var(--foreground))] lg:gap-[calc(12*var(--s))] lg:text-[calc(15*var(--s))] lg:before:mr-[calc(44*var(--s))] lg:before:h-[calc(34*var(--s))] lg:before:w-px lg:before:bg-[var(--border-hairline)] lg:before:content-['']"
                 >
                   <Icon
-                    className="h-[19px] w-[19px] text-[hsl(var(--yellow))] lg:h-[calc(21*var(--s))] lg:w-[calc(21*var(--s))]"
+                    className="h-[19px] w-[19px] text-[hsl(var(--yellow-ink))] lg:h-[calc(21*var(--s))] lg:w-[calc(21*var(--s))]"
                     strokeWidth={2}
                   />
                   {label}

@@ -19,7 +19,7 @@ import { TechChip } from "@/lib/techIcons";
 
 const typeStyles = {
   "Personal Project":
-    "border-[hsl(var(--primary))]/35 bg-[hsl(var(--primary))]/10 text-[hsl(var(--primary))]",
+    "border-[hsl(var(--primary))]/35 bg-[hsl(var(--primary))]/10 text-[hsl(var(--yellow-ink))]",
   "Professional Experience":
     "border-[hsl(var(--state-success))]/35 bg-[hsl(var(--state-success))]/10 text-[hsl(var(--state-success))]",
 } as const;
@@ -75,7 +75,7 @@ export default function FeaturedSystems() {
                 </h3>
               </div>
 
-              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 text-[hsl(var(--primary))]">
+              <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 text-[hsl(var(--yellow-ink))]">
                 {systemIcons[system.slug] ?? <Package className="h-5 w-5" />}
               </span>
             </div>
@@ -139,7 +139,7 @@ export default function FeaturedSystems() {
 
             {/* Footer CTA */}
             <div className="mt-auto flex items-center justify-between border-t border-[hsl(var(--border))]/60 pt-3 text-sm">
-              <span className="inline-flex items-center gap-2 text-[hsl(var(--primary))]">
+              <span className="inline-flex items-center gap-2 text-[hsl(var(--yellow-ink))]">
                 <Sparkles className="h-3.5 w-3.5" />
                 <span className="text-xs font-medium">Open system</span>
               </span>
