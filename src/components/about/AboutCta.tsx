@@ -55,7 +55,7 @@ export function AboutCta() {
             If you need someone
             <br className="hidden lg:block" /> who thinks in product,
             <br className="hidden lg:block" /> architecture{" "}
-            <span className="text-[hsl(var(--yellow))]">
+            <span className="text-[hsl(var(--yellow-ink))]">
               and delivery.
             </span>
           </h2>

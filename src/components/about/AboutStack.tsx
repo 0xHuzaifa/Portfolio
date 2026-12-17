@@ -34,7 +34,7 @@ export function AboutStack() {
         <AboutEyebrow>Stack</AboutEyebrow>
 
         <h2 className="mt-6 text-[clamp(2.25rem,9vw,56px)] font-extrabold leading-[1.02] tracking-[-0.033em] text-[hsl(var(--foreground))] lg:mt-[calc(34*var(--s))] lg:text-[calc(87*var(--s))] lg:leading-[calc(88*var(--s))]">
-          What I reach for<span className="text-[hsl(var(--yellow))]">.</span>
+          What I reach for<span className="text-[hsl(var(--yellow-ink))]">.</span>
         </h2>
 
         <dl className="mt-12 lg:mt-[calc(72*var(--s))]">
@@ -51,7 +51,7 @@ export function AboutStack() {
                 {items.map((item) => (
                   <span
                     key={item}
-                    className="inline-flex items-center rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[16px] py-[8px] text-[14px] font-semibold text-[hsl(var(--foreground))] transition-colors hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow))] lg:px-[calc(22*var(--s))] lg:py-[calc(11*var(--s))] lg:text-[calc(19*var(--s))]"
+                    className="inline-flex items-center rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[16px] py-[8px] text-[14px] font-semibold text-[hsl(var(--foreground))] transition-colors hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow-ink))] lg:px-[calc(22*var(--s))] lg:py-[calc(11*var(--s))] lg:text-[calc(19*var(--s))]"
                   >
                     {item}
                   </span>

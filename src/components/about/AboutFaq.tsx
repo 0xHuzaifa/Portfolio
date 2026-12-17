@@ -24,7 +24,7 @@ export function AboutFaq() {
             <h2 className="mt-6 text-[clamp(2.25rem,9vw,56px)] font-extrabold leading-[1.02] tracking-[-0.033em] text-[hsl(var(--foreground))] lg:mt-[calc(34*var(--s))] lg:text-[calc(87*var(--s))] lg:leading-[calc(88*var(--s))]">
               Before you
               <br />
-              get in touch<span className="text-[hsl(var(--yellow))]">.</span>
+              get in touch<span className="text-[hsl(var(--yellow-ink))]">.</span>
             </h2>
           </div>
 
@@ -43,7 +43,7 @@ export function AboutFaq() {
               className="border-t border-[var(--border-hairline)] py-7 lg:py-[calc(38*var(--s))]"
             >
               <div className="flex gap-5 lg:gap-[calc(24*var(--s))]">
-                <span className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow))] lg:pt-[calc(6*var(--s))] lg:text-[calc(15*var(--s))]">
+                <span className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow-ink))] lg:pt-[calc(6*var(--s))] lg:text-[calc(15*var(--s))]">
                   {faq.n}
                 </span>
                 <div>

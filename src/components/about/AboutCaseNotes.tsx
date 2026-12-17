@@ -51,7 +51,7 @@ export function AboutCaseNotes() {
             <br />
             solve from first
             <br />
-            <span className="text-[hsl(var(--yellow))]">principles.</span>
+            <span className="text-[hsl(var(--yellow-ink))]">principles.</span>
           </h2>
         </div>
 
@@ -79,7 +79,7 @@ export function AboutCaseNotes() {
             >
               <div
                 aria-hidden="true"
-                className="absolute right-[24px] top-[20px] font-extrabold leading-none text-[hsl(var(--yellow))]/35 text-[32px] lg:right-[calc(42*var(--s))] lg:top-[calc(34*var(--s))] lg:text-[calc(55*var(--s))]"
+                className="absolute right-[24px] top-[20px] font-extrabold leading-none text-[hsl(var(--yellow-ink))]/35 text-[32px] lg:right-[calc(42*var(--s))] lg:top-[calc(34*var(--s))] lg:text-[calc(55*var(--s))]"
               >
                 {note.n}
               </div>

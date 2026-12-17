@@ -30,7 +30,7 @@ export function AboutFocus() {
                   key={specialty}
                   className="flex gap-5 border-t border-[var(--border-hairline)] py-5 last:border-b lg:gap-[calc(26*var(--s))] lg:py-[calc(24*var(--s))]"
                 >
-                  <span className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow))] lg:pt-[calc(3*var(--s))] lg:text-[calc(15*var(--s))]">
+                  <span className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--yellow-ink))] lg:pt-[calc(3*var(--s))] lg:text-[calc(15*var(--s))]">
                     {`0${i + 1}`}
                   </span>
                   <p className="text-[16px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:text-[calc(20*var(--s))] lg:leading-[calc(31*var(--s))]">
