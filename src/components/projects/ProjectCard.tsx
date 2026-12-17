@@ -40,12 +40,9 @@ export function ProjectCard({
   const badgeExternal = Boolean(project.liveUrl);
 
   return (
-    <article className="pg-card group relative flex flex-col gap-5 rounded-[22px] border border-[var(--glass-border)] bg-[var(--glass-fill)] p-5 shadow-[var(--shadow)] backdrop-blur-[16px] transition-[transform,box-shadow] duration-300 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[3px] hover:shadow-[var(--shadow-hover)] sm:flex-row sm:gap-[27px]">
-      {/* Flush and cropped, exactly as the reference frames it. The current
-          assets are architecture diagrams rather than UI screenshots, so they
-          crop to their top edge — swapping in real product shots is the only
-          thing standing between this and the reference's shelf of dashboards. */}
-      <div className="relative aspect-[233/221] w-full shrink-0 overflow-hidden rounded-[12px] bg-[rgba(255,255,255,0.5)] sm:aspect-auto sm:h-auto sm:w-[53%] sm:self-stretch">
+    <article className="pg-card group relative flex flex-col gap-5 rounded-[22px] border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] p-5 shadow-[var(--shadow)] backdrop-blur-[16px] transition-[transform,box-shadow] duration-300 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[3px] hover:shadow-[var(--shadow-hover)] sm:flex-row sm:gap-[27px]">
+      {/* Flush and cropped, exactly as the reference frames it. */}
+      <div className="relative aspect-[233/221] w-full shrink-0 overflow-hidden rounded-[12px] border border-[var(--border-hairline)] bg-[var(--surface-card)] sm:aspect-auto sm:h-auto sm:w-[53%] sm:self-stretch">
         <Image
           src={project.image}
           alt={`${project.title} interface`}
@@ -60,7 +57,7 @@ export function ProjectCard({
         <div className="flex items-start justify-between gap-4">
           <span
             aria-hidden="true"
-            className="text-[44px] font-extrabold leading-[0.8] tracking-[-0.02em] text-[rgba(17,17,17,0.16)]"
+            className="text-[44px] font-extrabold leading-[0.8] tracking-[-0.02em] text-[var(--ghost-numeral)]"
           >
             {String(index + 1).padStart(2, "0")}
           </span>
@@ -76,21 +73,21 @@ export function ProjectCard({
                   ? `${project.title} — open live site`
                   : `${project.title} — open case study`
               }
-              className="flex h-[34px] w-[34px] flex-none items-center justify-center rounded-full bg-[hsl(var(--yellow))] shadow-[0_8px_18px_rgba(246,242,60,0.45)] transition-transform duration-200 ease-[var(--ease)] hover:-translate-y-[2px]"
+              className="flex h-[34px] w-[34px] flex-none items-center justify-center rounded-full bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_4px_14px_rgba(246,242,60,0.4)] transition-transform duration-200 ease-[var(--ease)] hover:-translate-y-[2px]"
             >
               <ArrowUpRight className="h-[17px] w-[17px]" strokeWidth={2.2} />
             </Link>
           )}
         </div>
 
-        <h3 className="mt-[18px] text-[22px] font-extrabold leading-[1.18] tracking-[-0.025em]">
+        <h3 className="mt-[18px] text-[22px] font-extrabold leading-[1.18] tracking-[-0.025em] text-[hsl(var(--foreground))]">
           {href ? (
             <Link
               href={href}
               {...(external
                 ? { target: "_blank", rel: "noreferrer" }
                 : undefined)}
-              className="transition-colors duration-200 hover:text-[hsl(var(--ink-2))]"
+              className="transition-colors duration-200 hover:text-[hsl(var(--yellow))]"
             >
               {project.title}
             </Link>
@@ -105,8 +102,8 @@ export function ProjectCard({
               key={category}
               className={`rounded-full px-[12px] py-[5px] text-[12px] font-semibold ${
                 i === 0
-                  ? "bg-[hsl(var(--yellow))]"
-                  : "border border-[var(--glass-border-ink)] bg-[var(--glass-fill-strong)] text-[hsl(var(--ink-2))]"
+                  ? "bg-[hsl(var(--yellow))] text-[#111111]"
+                  : "border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] text-[hsl(var(--text-secondary))]"
               }`}
             >
               {category}
@@ -114,7 +111,7 @@ export function ProjectCard({
           ))}
         </div>
 
-        <p className="mt-[16px] text-[15px] leading-[25px] text-[hsl(var(--ink-2))]">
+        <p className="mt-[16px] text-[15px] leading-[25px] text-[hsl(var(--text-secondary))]">
           {project.description}
         </p>
 
@@ -124,7 +121,7 @@ export function ProjectCard({
             {...(external
               ? { target: "_blank", rel: "noreferrer" }
               : undefined)}
-            className="mt-auto inline-flex w-fit items-center gap-[10px] pt-5 text-[15px] font-bold transition-transform duration-200 ease-[var(--ease)] hover:translate-x-[3px]"
+            className="mt-auto inline-flex w-fit items-center gap-[10px] pt-5 text-[15px] font-bold text-[hsl(var(--foreground))] transition-colors duration-200 hover:text-[hsl(var(--yellow))]"
           >
             {label}
             <ArrowRight className="h-[16px] w-[16px]" strokeWidth={2.2} />

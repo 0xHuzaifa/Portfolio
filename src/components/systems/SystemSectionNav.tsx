@@ -82,7 +82,7 @@ export function SystemSectionNav({ sections }: { sections: SystemSection[] }) {
       // few pixels of gap between the two, and page content ran up through it
       // while scrolling — the rail was pinned, but it read as sliding. The
       // offset has to come off the same `--s` the header sizes itself with.
-      className="sticky top-[88px] z-30 border-b border-[var(--ink-a08)] bg-[hsl(var(--beige-1))]/92 backdrop-blur-[18px] lg:top-[calc(88*var(--s))]"
+      className="sticky top-[88px] z-30 border-b border-[var(--border-hairline)] bg-[hsl(var(--background))]/85 backdrop-blur-[18px] lg:top-[calc(88*var(--s))]"
     >
       <div className="mx-auto w-full max-w-[1400px] px-6 md:px-10">
         <ul className="-mx-2 flex items-center gap-1 overflow-x-auto md:gap-4 lg:justify-between">
@@ -96,8 +96,8 @@ export function SystemSectionNav({ sections }: { sections: SystemSection[] }) {
                   aria-current={on ? "true" : undefined}
                   className={`inline-flex items-center gap-[10px] whitespace-nowrap border-b-2 px-2 py-[18px] text-[14px] font-semibold tracking-[0.02em] transition-colors duration-200 md:py-[20px] ${
                     on
-                      ? "border-[hsl(var(--yellow-deep))] border-b-3 text-[hsl(var(--ink-1))]"
-                      : "border-transparent text-[hsl(var(--ink-3))] hover:text-[hsl(var(--ink-1))]"
+                      ? "border-[hsl(var(--yellow))] border-b-3 text-[hsl(var(--yellow))]"
+                      : "border-transparent text-[hsl(var(--text-muted))] hover:text-[hsl(var(--foreground))]"
                   }`}
                 >
                   {/* The number takes the label's colour: it is part of the
