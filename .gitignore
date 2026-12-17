@@ -45,3 +45,6 @@ next-env.d.ts
 
 # Design references — kept locally, not in the repo
 /New folder (2)/
+
+# Laptop sequence frames — kept locally
+/public/laptop/
