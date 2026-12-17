@@ -33,8 +33,8 @@ export function AboutStack() {
       <div style={scale} className={flowStageClass}>
         <AboutEyebrow>Stack</AboutEyebrow>
 
-        <h2 className="mt-6 text-[clamp(2.25rem,9vw,56px)] font-extrabold leading-[1.02] tracking-[-0.033em] lg:mt-[calc(34*var(--s))] lg:text-[calc(87*var(--s))] lg:leading-[calc(88*var(--s))]">
-          What I reach for<span className="text-[hsl(var(--yellow-deep))]">.</span>
+        <h2 className="mt-6 text-[clamp(2.25rem,9vw,56px)] font-extrabold leading-[1.02] tracking-[-0.033em] text-[hsl(var(--foreground))] lg:mt-[calc(34*var(--s))] lg:text-[calc(87*var(--s))] lg:leading-[calc(88*var(--s))]">
+          What I reach for<span className="text-[hsl(var(--yellow))]">.</span>
         </h2>
 
         <dl className="mt-12 lg:mt-[calc(72*var(--s))]">
@@ -42,16 +42,16 @@ export function AboutStack() {
             <div
               key={category}
               data-reveal
-              className="grid grid-cols-1 gap-3 border-t border-[var(--ink-a12)] py-6 last:border-b sm:grid-cols-[180px_1fr] sm:gap-8 lg:grid-cols-[calc(230*var(--s))_1fr] lg:gap-[calc(40*var(--s))] lg:py-[calc(34*var(--s))]"
+              className="grid grid-cols-1 gap-3 border-t border-[var(--border-hairline)] py-6 last:border-b sm:grid-cols-[180px_1fr] sm:gap-8 lg:grid-cols-[calc(230*var(--s))_1fr] lg:gap-[calc(40*var(--s))] lg:py-[calc(34*var(--s))]"
             >
-              <dt className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--ink-3))] sm:pt-[10px] lg:pt-[calc(12*var(--s))] lg:text-[calc(15*var(--s))]">
+              <dt className="font-data text-[11px] uppercase tracking-[0.18em] text-[hsl(var(--text-muted))] sm:pt-[10px] lg:pt-[calc(12*var(--s))] lg:text-[calc(15*var(--s))]">
                 {categoryLabels[category]}
               </dt>
               <dd className="flex flex-wrap gap-[10px] lg:gap-[calc(14*var(--s))]">
                 {items.map((item) => (
                   <span
                     key={item}
-                    className="inline-flex items-center rounded-full border border-[var(--ink-a12)] px-[16px] py-[8px] text-[14px] font-semibold lg:px-[calc(22*var(--s))] lg:py-[calc(11*var(--s))] lg:text-[calc(19*var(--s))]"
+                    className="inline-flex items-center rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[16px] py-[8px] text-[14px] font-semibold text-[hsl(var(--foreground))] transition-colors hover:border-[hsl(var(--yellow))]/50 hover:text-[hsl(var(--yellow))] lg:px-[calc(22*var(--s))] lg:py-[calc(11*var(--s))] lg:text-[calc(19*var(--s))]"
                   >
                     {item}
                   </span>

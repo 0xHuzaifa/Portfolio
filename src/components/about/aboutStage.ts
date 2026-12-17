@@ -12,7 +12,7 @@
  * changes out of a file the /systems work is also using.
  */
 export const flowSectionClass =
-  "relative w-full overflow-hidden bg-[hsl(var(--beige-1))] text-[hsl(var(--ink-1))] lg:grid lg:place-items-center";
+  "relative w-full overflow-hidden bg-[hsl(var(--background))] text-[hsl(var(--foreground))] transition-colors duration-300 lg:grid lg:place-items-center";
 
 export const flowStageClass =
   "relative w-full px-6 py-16 md:px-8 lg:w-[calc(1620*var(--s))] lg:px-0 lg:py-[calc(130*var(--s))]";
