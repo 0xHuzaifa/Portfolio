@@ -113,7 +113,7 @@ export function ServicesPageContent() {
     <RevealContainer>
       {/* Hero */}
       <section className="mx-auto w-full max-w-6xl px-4 pt-16 md:px-6 md:pt-20">
-        <Eyebrow className="text-[hsl(var(--primary))]">Services</Eyebrow>
+        <Eyebrow className="text-[hsl(var(--yellow-ink))]">Services</Eyebrow>
         <h1 className="mt-3 max-w-3xl text-4xl font-bold leading-[1.15] tracking-[-0.02em] md:text-5xl">
           I help founders and teams turn complex workflows into software people
           can actually use.
@@ -151,7 +151,7 @@ export function ServicesPageContent() {
                 data-reveal
                 className="rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-6 transition-colors hover:border-[hsl(var(--primary))]/25"
               >
-                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+                <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
                   <Icon className="h-5 w-5" />
                 </span>
                 <h2 className="mt-5 text-xl font-semibold">{service.title}</h2>
@@ -190,7 +190,7 @@ export function ServicesPageContent() {
               data-reveal
               className="rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-5"
             >
-              <span className="font-data text-xs font-semibold text-[hsl(var(--primary))]/60">
+              <span className="font-data text-xs font-semibold text-[hsl(var(--yellow-ink))]/60">
                 0{index + 1}
               </span>
               <h3 className="mt-3 text-base font-semibold">{item.title}</h3>
@@ -227,12 +227,12 @@ export function ServicesPageContent() {
                   key={step.step}
                   className="flex gap-4 rounded-xl border border-[hsl(var(--border))] bg-[hsl(var(--background))]/60 p-4"
                 >
-                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+                  <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
                     <Icon className="h-4 w-4" />
                   </span>
                   <div>
                     <div className="flex items-center gap-2">
-                      <span className="font-data text-[10px] font-semibold uppercase tracking-widest text-[hsl(var(--primary))]/60">
+                      <span className="font-data text-[10px] font-semibold uppercase tracking-widest text-[hsl(var(--yellow-ink))]/60">
                         {step.step}
                       </span>
                       <p className="text-sm font-semibold">{step.title}</p>
@@ -273,7 +273,7 @@ export function ServicesPageContent() {
             data-reveal
             className="rounded-2xl border border-[hsl(var(--primary))]/25 bg-[linear-gradient(135deg,hsla(227,68%,55%,0.14),transparent_42%),hsl(var(--card))] p-6"
           >
-            <Eyebrow className="text-[hsl(var(--primary))]">
+            <Eyebrow className="text-[hsl(var(--yellow-ink))]">
               Ready to start
             </Eyebrow>
             <h2 className="mt-3 text-2xl font-semibold">
@@ -324,7 +324,7 @@ export function ServicesPageContent() {
                   <span className="font-data text-xs uppercase tracking-[0.2em] text-[hsl(var(--muted-foreground))]">
                     Phase 0{index + 1}
                   </span>
-                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
                     <Icon className="h-4 w-4" />
                   </span>
                 </div>

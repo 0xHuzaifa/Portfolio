@@ -155,7 +155,7 @@ export function SystemPageContent({ system }: { system: System }) {
                   }`}
                 >
                   <Icon
-                    className="mt-[2px] h-[19px] w-[19px] flex-none text-[hsl(var(--yellow))]"
+                    className="mt-[2px] h-[19px] w-[19px] flex-none text-[hsl(var(--yellow-ink))]"
                     strokeWidth={1.7}
                     aria-hidden="true"
                   />
@@ -181,7 +181,7 @@ export function SystemPageContent({ system }: { system: System }) {
                 {results.slice(0, 4).map((item) => (
                   <li key={item} className="flex items-start gap-[11px]">
                     <CheckCircle2
-                      className="mt-[2px] h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
+                      className="mt-[2px] h-[17px] w-[17px] flex-none text-[hsl(var(--yellow-ink))]"
                       strokeWidth={2}
                       aria-hidden="true"
                     />
@@ -294,7 +294,7 @@ export function SystemPageContent({ system }: { system: System }) {
                   key={label}
                   className="border-t border-[var(--border-hairline)] pt-5"
                 >
-                  <dt className="flex items-center gap-[9px] font-data text-[12px] uppercase tracking-[0.14em] text-[hsl(var(--yellow))]">
+                  <dt className="flex items-center gap-[9px] font-data text-[12px] uppercase tracking-[0.14em] text-[hsl(var(--yellow-ink))]">
                     <Layers
                       className="h-[14px] w-[14px]"
                       strokeWidth={1.8}
@@ -323,7 +323,7 @@ export function SystemPageContent({ system }: { system: System }) {
               {results.map((item) => (
                 <li key={item} className="flex items-start gap-[13px]">
                   <CheckCircle2
-                    className="mt-[3px] h-[18px] w-[18px] flex-none text-[hsl(var(--yellow))]"
+                    className="mt-[3px] h-[18px] w-[18px] flex-none text-[hsl(var(--yellow-ink))]"
                     strokeWidth={2}
                     aria-hidden="true"
                   />

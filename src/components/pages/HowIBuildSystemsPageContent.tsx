@@ -14,7 +14,7 @@ export function HowIBuildSystemsPageContent() {
       <section className="relative overflow-hidden rounded-2xl border border-[hsl(var(--border))] bg-[hsl(var(--card))] p-6 md:p-8">
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(59,130,246,0.16),transparent_40%),radial-gradient(circle_at_bottom_right,rgba(246,242,60,0.08),transparent_34%)]" />
         <div className="relative">
-          <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--primary))] font-bold">
+          <p className="text-xs uppercase tracking-[0.28em] text-[hsl(var(--yellow-ink))] font-bold">
             Process
           </p>
           <h1 className="mt-3 max-w-3xl text-4xl font-semibold leading-tight text-[hsl(var(--foreground))]">
@@ -42,7 +42,7 @@ export function HowIBuildSystemsPageContent() {
                 <span className="text-xs uppercase tracking-[0.24em] text-[hsl(var(--muted-foreground))]">
                   Phase 0{index + 1}
                 </span>
-                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--primary))]">
+                <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[hsl(var(--primary))]/14 text-[hsl(var(--yellow-ink))]">
                   <Icon className="h-5 w-5" />
                 </span>
               </div>
