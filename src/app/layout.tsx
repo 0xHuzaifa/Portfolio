@@ -4,6 +4,7 @@ import "./globals.css";
 import { ChatLauncher } from "@/components/assistant/ChatLauncher";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { SiteHeader } from "@/components/layout/SiteHeader";
+import { ThemeProvider } from "@/components/theme/ThemeProvider";
 import { Toaster } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 
@@ -134,13 +135,20 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
         />
-        <TooltipProvider delayDuration={150}>
-          <SiteHeader />
-          <main className="min-h-dvh">{children}</main>
-          <SiteFooter />
-          <ChatLauncher />
-          <Toaster richColors position="top-right" />
-        </TooltipProvider>
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem
+          disableTransitionOnChange={false}
+        >
+          <TooltipProvider delayDuration={150}>
+            <SiteHeader />
+            <main className="min-h-dvh">{children}</main>
+            <SiteFooter />
+            <ChatLauncher />
+            <Toaster richColors position="top-right" />
+          </TooltipProvider>
+        </ThemeProvider>
       </body>
     </html>
   );
