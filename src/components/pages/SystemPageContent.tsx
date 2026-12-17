@@ -45,7 +45,7 @@ const CONTENT = "mx-auto w-full max-w-[1400px] px-6 md:px-10";
  *  thinner than `--glass-fill-strong` — the page canvas has to stay readable
  *  through it, or six stacked bands turn the beige into a white column. */
 const BAND =
-  "rounded-[26px] border border-white/45 bg-white/[0.30] shadow-[var(--shadow-sm)] backdrop-blur-[20px]";
+  "rounded-[26px] border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] shadow-[var(--shadow-sm)] backdrop-blur-[20px]";
 
 export function SystemPageContent({ system }: { system: System }) {
   // The card-level entry for the same work. Absent for a system with no grid
@@ -95,11 +95,6 @@ export function SystemPageContent({ system }: { system: System }) {
   const hasGallery = (system.images?.length ?? 0) > 1;
   const results = system.impact ?? system.highlights;
 
-  // No Gallery entry, deliberately. The screenshots share a row with the
-  // feature list, so both start at the same scroll position — the rail resolves
-  // ties to the topmost section, which means Gallery could never light up and
-  // the reader watched the rail jump Features → Tech Stack → Impact. A rail
-  // item that can never be current is worse than one that is not there.
   const sections: SystemSection[] = [
     { id: "overview", label: "Overview" },
     { id: "features", label: "Features" },
@@ -108,7 +103,7 @@ export function SystemPageContent({ system }: { system: System }) {
   ];
 
   return (
-    <main className="bg-[hsl(var(--beige-1))] text-[hsl(var(--ink-1))]">
+    <main className="bg-[hsl(var(--background))] text-[hsl(var(--foreground))]">
       <SystemStage system={system} title={title} categories={categories} />
 
       <SystemSectionNav sections={sections} />
@@ -119,20 +114,20 @@ export function SystemPageContent({ system }: { system: System }) {
           className={`${BAND} grid gap-10 p-8 lg:grid-cols-4 lg:gap-8 lg:p-10`}
         >
           <div>
-            <h2 className="text-[30px] font-extrabold tracking-[-0.03em] lg:text-[34px]">
+            <h2 className="text-[30px] font-extrabold tracking-[-0.03em] text-[hsl(var(--foreground))] lg:text-[34px]">
               Overview
             </h2>
-            <p className="mt-6 text-[15px] leading-[1.75] text-[hsl(var(--ink-2))]">
+            <p className="mt-6 text-[15px] leading-[1.75] text-[hsl(var(--text-secondary))]">
               {system.shortDescription}
             </p>
           </div>
 
-          <div className="lg:border-l lg:border-[var(--ink-a08)] lg:pl-8">
-            <h3 className="text-[17px] font-bold tracking-[-0.02em]">
+          <div className="lg:border-l lg:border-[var(--border-hairline)] lg:pl-8">
+            <h3 className="text-[17px] font-bold tracking-[-0.02em] text-[hsl(var(--foreground))]">
               My Role
             </h3>
             {system.role && (
-              <p className="mt-5 text-[15px] font-medium text-[hsl(var(--ink-1))]">
+              <p className="mt-5 text-[15px] font-medium text-[hsl(var(--foreground))]">
                 {roleTitle(system.role)}
               </p>
             )}
@@ -141,7 +136,7 @@ export function SystemPageContent({ system }: { system: System }) {
                 {system.contributions.slice(0, 3).map((item) => (
                   <li
                     key={item}
-                    className="relative pl-[18px] text-[14px] leading-[1.6] text-[hsl(var(--ink-2))] before:absolute before:left-0 before:top-[9px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-[hsl(var(--ink-3))]"
+                    className="relative pl-[18px] text-[14px] leading-[1.6] text-[hsl(var(--text-secondary))] before:absolute before:left-0 before:top-[9px] before:h-[5px] before:w-[5px] before:rounded-full before:bg-[hsl(var(--yellow))]"
                   >
                     {item}
                   </li>
@@ -151,24 +146,24 @@ export function SystemPageContent({ system }: { system: System }) {
           </div>
 
           {facts.length > 0 && (
-            <dl className="lg:border-l lg:border-[var(--ink-a08)] lg:pl-8">
+            <dl className="lg:border-l lg:border-[var(--border-hairline)] lg:pl-8">
               {facts.map(({ icon: Icon, label, value }, i) => (
                 <div
                   key={label}
                   className={`flex items-start gap-[14px] ${
-                    i > 0 ? "mt-6 border-t border-[var(--ink-a08)] pt-6" : ""
+                    i > 0 ? "mt-6 border-t border-[var(--border-hairline)] pt-6" : ""
                   }`}
                 >
                   <Icon
-                    className="mt-[2px] h-[19px] w-[19px] flex-none text-[hsl(var(--ink-3))]"
+                    className="mt-[2px] h-[19px] w-[19px] flex-none text-[hsl(var(--yellow))]"
                     strokeWidth={1.7}
                     aria-hidden="true"
                   />
                   <div>
-                    <dt className="text-[16px] font-bold tracking-[-0.01em]">
+                    <dt className="text-[16px] font-bold tracking-[-0.01em] text-[hsl(var(--foreground))]">
                       {label}
                     </dt>
-                    <dd className="mt-[5px] text-[14px] text-[hsl(var(--ink-2))]">
+                    <dd className="mt-[5px] text-[14px] text-[hsl(var(--text-secondary))]">
                       {value}
                     </dd>
                   </div>
@@ -178,19 +173,19 @@ export function SystemPageContent({ system }: { system: System }) {
           )}
 
           {results.length > 0 && (
-            <div className="lg:border-l lg:border-[var(--ink-a08)] lg:pl-8">
-              <h3 className="text-[17px] font-bold tracking-[-0.02em]">
+            <div className="lg:border-l lg:border-[var(--border-hairline)] lg:pl-8">
+              <h3 className="text-[17px] font-bold tracking-[-0.02em] text-[hsl(var(--foreground))]">
                 Key Results
               </h3>
               <ul className="mt-5 space-y-[14px]">
                 {results.slice(0, 4).map((item) => (
                   <li key={item} className="flex items-start gap-[11px]">
                     <CheckCircle2
-                      className="mt-[2px] h-[17px] w-[17px] flex-none text-[hsl(var(--yellow-deep))]"
+                      className="mt-[2px] h-[17px] w-[17px] flex-none text-[hsl(var(--yellow))]"
                       strokeWidth={2}
                       aria-hidden="true"
                     />
-                    <span className="text-[14px] leading-[1.6] text-[hsl(var(--ink-2))]">
+                    <span className="text-[14px] leading-[1.6] text-[hsl(var(--text-secondary))]">
                       {item}
                     </span>
                   </li>
@@ -209,22 +204,22 @@ export function SystemPageContent({ system }: { system: System }) {
               <div
                 key={heading}
                 className={
-                  i > 0 ? "lg:border-l lg:border-[var(--ink-a08)] lg:pl-8" : ""
+                  i > 0 ? "lg:border-l lg:border-[var(--border-hairline)] lg:pl-8" : ""
                 }
               >
                 <div className="flex items-center gap-[13px]">
-                  <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-[11px] bg-[hsl(var(--yellow))]">
+                  <span className="flex h-[38px] w-[38px] flex-none items-center justify-center rounded-[11px] bg-[hsl(var(--yellow))] text-[#111111]">
                     <Icon
                       className="h-[18px] w-[18px]"
                       strokeWidth={1.9}
                       aria-hidden="true"
                     />
                   </span>
-                  <h3 className="text-[17px] font-bold tracking-[-0.02em]">
+                  <h3 className="text-[17px] font-bold tracking-[-0.02em] text-[hsl(var(--foreground))]">
                     {heading}
                   </h3>
                 </div>
-                <p className="mt-4 text-[14px] leading-[1.7] text-[hsl(var(--ink-2))]">
+                <p className="mt-4 text-[14px] leading-[1.7] text-[hsl(var(--text-secondary))]">
                   {body}
                 </p>
               </div>
@@ -238,13 +233,13 @@ export function SystemPageContent({ system }: { system: System }) {
         <div className={`${BAND} p-8 lg:p-10`}>
           <div className="grid gap-12 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-14">
             <div id="features" className="scroll-mt-[150px]">
-              <h2 className="text-[26px] font-extrabold tracking-[-0.03em] lg:text-[30px]">
+              <h2 className="text-[26px] font-extrabold tracking-[-0.03em] text-[hsl(var(--foreground))] lg:text-[30px]">
                 Core Features
               </h2>
               <ul className="mt-8 grid gap-x-8 gap-y-7 sm:grid-cols-2 lg:grid-cols-2">
                 {features.map(({ title: heading, detail }) => (
                   <li key={heading} className="flex items-start gap-[13px]">
-                    <span className="flex h-[34px] w-[34px] flex-none items-center justify-center rounded-[10px] bg-[hsl(var(--yellow))]">
+                    <span className="flex h-[34px] w-[34px] flex-none items-center justify-center rounded-[10px] bg-[hsl(var(--yellow))] text-[#111111]">
                       <Sparkles
                         className="h-[16px] w-[16px]"
                         strokeWidth={1.8}
@@ -252,11 +247,11 @@ export function SystemPageContent({ system }: { system: System }) {
                       />
                     </span>
                     <div>
-                      <h3 className="text-[15px] font-bold leading-[1.35] tracking-[-0.01em]">
+                      <h3 className="text-[15px] font-bold leading-[1.35] tracking-[-0.01em] text-[hsl(var(--foreground))]">
                         {heading}
                       </h3>
                       {detail && (
-                        <p className="mt-[6px] text-[13px] leading-[1.6] text-[hsl(var(--ink-2))]">
+                        <p className="mt-[6px] text-[13px] leading-[1.6] text-[hsl(var(--text-secondary))]">
                           {detail}
                         </p>
                       )}
@@ -280,10 +275,10 @@ export function SystemPageContent({ system }: { system: System }) {
         <div className={`${BAND} p-8 lg:p-10`}>
           <div className="grid gap-10 lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] lg:gap-14">
             <div>
-              <h2 className="text-[26px] font-extrabold tracking-[-0.03em] lg:text-[30px]">
+              <h2 className="text-[26px] font-extrabold tracking-[-0.03em] text-[hsl(var(--foreground))] lg:text-[30px]">
                 Tech Stack
               </h2>
-              <p className="mt-5 max-w-[420px] text-[15px] leading-[1.7] text-[hsl(var(--ink-2))]">
+              <p className="mt-5 max-w-[420px] text-[15px] leading-[1.7] text-[hsl(var(--text-secondary))]">
                 What the system runs on, and the decisions behind each layer.
               </p>
               <div className="mt-7 flex flex-wrap gap-[10px]">
@@ -297,9 +292,9 @@ export function SystemPageContent({ system }: { system: System }) {
               {architectureRows(system).map(({ label, value }) => (
                 <div
                   key={label}
-                  className="border-t border-[var(--ink-a08)] pt-5"
+                  className="border-t border-[var(--border-hairline)] pt-5"
                 >
-                  <dt className="flex items-center gap-[9px] font-data text-[12px] uppercase tracking-[0.14em] text-[hsl(var(--ink-3))]">
+                  <dt className="flex items-center gap-[9px] font-data text-[12px] uppercase tracking-[0.14em] text-[hsl(var(--yellow))]">
                     <Layers
                       className="h-[14px] w-[14px]"
                       strokeWidth={1.8}
@@ -307,7 +302,7 @@ export function SystemPageContent({ system }: { system: System }) {
                     />
                     {label}
                   </dt>
-                  <dd className="mt-[9px] text-[15px] leading-[1.55]">
+                  <dd className="mt-[9px] text-[15px] leading-[1.55] text-[hsl(var(--foreground))]">
                     {value}
                   </dd>
                 </div>
@@ -321,18 +316,18 @@ export function SystemPageContent({ system }: { system: System }) {
       {results.length > 0 && (
         <section id="impact" className={`${CONTENT} scroll-mt-[150px] pt-14`}>
           <div className={`${BAND} p-8 lg:p-10`}>
-            <h2 className="text-[26px] font-extrabold tracking-[-0.03em] lg:text-[30px]">
+            <h2 className="text-[26px] font-extrabold tracking-[-0.03em] text-[hsl(var(--foreground))] lg:text-[30px]">
               Impact
             </h2>
             <ul className="mt-8 grid gap-x-10 gap-y-6 md:grid-cols-2">
               {results.map((item) => (
                 <li key={item} className="flex items-start gap-[13px]">
                   <CheckCircle2
-                    className="mt-[3px] h-[18px] w-[18px] flex-none text-[hsl(var(--yellow-deep))]"
+                    className="mt-[3px] h-[18px] w-[18px] flex-none text-[hsl(var(--yellow))]"
                     strokeWidth={2}
                     aria-hidden="true"
                   />
-                  <span className="text-[15px] leading-[1.65] text-[hsl(var(--ink-2))]">
+                  <span className="text-[15px] leading-[1.65] text-[hsl(var(--text-secondary))]">
                     {item}
                   </span>
                 </li>
@@ -347,22 +342,22 @@ export function SystemPageContent({ system }: { system: System }) {
         <div
           className={`${BAND} flex flex-col gap-8 p-8 lg:flex-row lg:items-center lg:gap-12 lg:p-10`}
         >
-          <span className="flex h-[72px] w-[72px] flex-none items-center justify-center rounded-full bg-[hsl(var(--yellow))] shadow-[0_12px_30px_rgba(246,242,60,0.5)]">
+          <span className="flex h-[72px] w-[72px] flex-none items-center justify-center rounded-full bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_6px_20px_rgba(246,242,60,0.4)]">
             <CalendarDays
               className="h-[30px] w-[30px]"
               strokeWidth={1.9}
               aria-hidden="true"
             />
           </span>
-          <h2 className="max-w-[380px] text-[30px] font-extrabold leading-[1.15] tracking-[-0.03em] lg:text-[34px]">
+          <h2 className="max-w-[380px] text-[30px] font-extrabold leading-[1.15] tracking-[-0.03em] text-[hsl(var(--foreground))] lg:text-[34px]">
             Have a similar project in mind?
           </h2>
-          <p className="max-w-[300px] flex-1 text-[16px] leading-[1.6] text-[hsl(var(--ink-2))] lg:border-l lg:border-[var(--ink-a08)] lg:pl-12">
+          <p className="max-w-[300px] flex-1 text-[16px] leading-[1.6] text-[hsl(var(--text-secondary))] lg:border-l lg:border-[var(--border-hairline)] lg:pl-12">
             Let&rsquo;s build something exceptional together.
           </p>
           <Link
             href="/contact"
-            className="inline-flex flex-none items-center gap-[10px] self-start rounded-full bg-[hsl(var(--yellow))] px-[28px] py-[15px] text-[15px] font-bold tracking-[0.02em] shadow-[var(--shadow-sm)] transition-[transform,background-color] duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:bg-[hsl(var(--yellow-deep))] lg:self-auto"
+            className="inline-flex flex-none items-center gap-[10px] self-start rounded-full bg-[hsl(var(--yellow))] px-[28px] py-[15px] text-[15px] font-bold tracking-[0.02em] text-[#111111] shadow-[0_0_15px_rgba(246,242,60,0.35)] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:shadow-[0_0_20px_rgba(246,242,60,0.5)] lg:self-auto"
           >
             LET&rsquo;S TALK
             <ArrowRight
