@@ -22,7 +22,7 @@ export const scale = {
 
 /** Full-bleed, one screen tall, stage centred. */
 export const sectionClass =
-  "relative w-full overflow-hidden bg-[hsl(var(--beige-1))] text-[hsl(var(--ink-1))] lg:grid lg:h-svh lg:place-items-center";
+  "relative w-full overflow-hidden bg-[hsl(var(--background))] text-[hsl(var(--foreground))] transition-colors duration-300 lg:grid lg:h-svh lg:place-items-center";
 
 /** The canvas itself: fixed 1620x875 design units on lg, plain flow below it. */
 export const stageClass =
@@ -34,7 +34,7 @@ export const stageClass =
  * section sizes to it rather than to the viewport.
  */
 export const halfSectionClass =
-  "relative w-full overflow-hidden bg-[hsl(var(--beige-1))] text-[hsl(var(--ink-1))] lg:grid lg:place-items-center";
+  "relative w-full overflow-hidden bg-[hsl(var(--background))] text-[hsl(var(--foreground))] transition-colors duration-300 lg:grid lg:place-items-center";
 
 export const halfStageClass =
   "relative w-full px-6 py-12 md:px-8 lg:h-[calc(437*var(--s))] lg:w-[calc(1620*var(--s))] lg:px-0 lg:py-0";

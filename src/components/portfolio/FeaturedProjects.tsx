@@ -152,17 +152,17 @@ export function FeaturedProjects() {
           Featured Projects
         </Eyebrow>
 
-        <h2 className="fp-head mt-6 text-[clamp(2.25rem,9vw,64px)] font-extrabold leading-[1.06] tracking-[-0.032em] lg:absolute lg:left-[calc(68*var(--s))] lg:top-[calc(138*var(--s))] lg:mt-0 lg:text-[calc(56*var(--s))] lg:leading-[calc(60*var(--s))]">
+        <h2 className="fp-head mt-6 text-[clamp(2.25rem,9vw,64px)] font-extrabold leading-[1.06] tracking-[-0.032em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(68*var(--s))] lg:top-[calc(138*var(--s))] lg:mt-0 lg:text-[calc(56*var(--s))] lg:leading-[calc(60*var(--s))]">
           Systems I&rsquo;ve
           <br />
           Built &amp; Shipped
-          <span className="text-[hsl(var(--yellow-deep))]">.</span>
+          <span className="text-[hsl(var(--yellow))]">.</span>
         </h2>
 
-        <p className="fp-head mt-5 text-[17px] leading-[1.5] text-[hsl(var(--ink-2))] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(272*var(--s))] lg:mt-0 lg:w-[calc(430*var(--s))] lg:text-[calc(16*var(--s))] lg:leading-[calc(24*var(--s))]">
+        <p className="fp-head mt-5 text-[17px] leading-[1.5] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(70*var(--s))] lg:top-[calc(272*var(--s))] lg:mt-0 lg:w-[calc(430*var(--s))] lg:text-[calc(16*var(--s))] lg:leading-[calc(24*var(--s))]">
           A selection of production systems built
           <br className="hidden lg:block" /> to solve{" "}
-          <strong className="font-bold text-[hsl(var(--ink-1))] [border-bottom:3px_solid_hsl(var(--yellow))]">
+          <strong className="font-bold text-[hsl(var(--foreground))] [border-bottom:3px_solid_hsl(var(--yellow))]">
             real business problems.
           </strong>
         </p>
@@ -172,7 +172,7 @@ export function FeaturedProjects() {
 
         {/* ---------- featured project detail ---------- */}
         <div className="mt-12 lg:mt-0">
-          <div className="fp-detail text-[64px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow-deep))] lg:absolute lg:left-[calc(830*var(--s))] lg:top-[calc(148*var(--s))] lg:text-[calc(92*var(--s))]">
+          <div className="fp-detail text-[64px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow))] drop-shadow-[0_0_20px_rgba(246,242,60,0.2)] lg:absolute lg:left-[calc(830*var(--s))] lg:top-[calc(148*var(--s))] lg:text-[calc(92*var(--s))]">
             {featured.index}
           </div>
 
@@ -183,11 +183,11 @@ export function FeaturedProjects() {
             {featured.kind}
           </Eyebrow>
 
-          <h3 className="fp-detail mt-3 text-[30px] font-extrabold tracking-[-0.025em] lg:absolute lg:left-[calc(832*var(--s))] lg:top-[calc(284*var(--s))] lg:mt-0 lg:text-[calc(30*var(--s))]">
+          <h3 className="fp-detail mt-3 text-[30px] font-extrabold tracking-[-0.025em] text-[hsl(var(--foreground))] lg:absolute lg:left-[calc(832*var(--s))] lg:top-[calc(284*var(--s))] lg:mt-0 lg:text-[calc(30*var(--s))]">
             {featured.title}
           </h3>
 
-          <p className="fp-detail mt-4 max-w-[420px] text-[16px] leading-[1.5] text-[hsl(var(--ink-2))] lg:absolute lg:left-[calc(831*var(--s))] lg:top-[calc(334*var(--s))] lg:mt-0 lg:w-[calc(300*var(--s))] lg:max-w-none lg:text-[calc(15*var(--s))] lg:leading-[calc(21.5*var(--s))]">
+          <p className="fp-detail mt-4 max-w-[420px] text-[16px] leading-[1.5] text-[hsl(var(--text-secondary))] lg:absolute lg:left-[calc(831*var(--s))] lg:top-[calc(334*var(--s))] lg:mt-0 lg:w-[calc(300*var(--s))] lg:max-w-none lg:text-[calc(15*var(--s))] lg:leading-[calc(21.5*var(--s))]">
             {featured.description}
           </p>
 
@@ -199,14 +199,14 @@ export function FeaturedProjects() {
                 className={`flex flex-col justify-between rounded-[16px] p-[16px] ${glass} lg:flex-1 lg:rounded-[calc(16*var(--s))] lg:p-[calc(14*var(--s))]`}
               >
                 <Icon
-                  className="h-[24px] w-[24px] text-[hsl(var(--yellow-deep))] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
+                  className="h-[24px] w-[24px] text-[hsl(var(--yellow))] drop-shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
                   strokeWidth={2}
                 />
                 <div className="mt-4 lg:mt-0">
-                  <div className="whitespace-nowrap text-[20px] font-extrabold leading-none tracking-[-0.02em] lg:text-[calc(21*var(--s))]">
+                  <div className="whitespace-nowrap text-[20px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--foreground))] lg:text-[calc(21*var(--s))]">
                     {value}
                   </div>
-                  <div className="mt-[6px] whitespace-nowrap text-[13px] leading-[1.2] text-[hsl(var(--ink-2))] lg:mt-[calc(6*var(--s))] lg:text-[calc(11*var(--s))]">
+                  <div className="mt-[6px] whitespace-nowrap text-[13px] leading-[1.2] text-[hsl(var(--text-secondary))] lg:mt-[calc(6*var(--s))] lg:text-[calc(11*var(--s))]">
                     {label}
                   </div>
                 </div>
@@ -218,14 +218,14 @@ export function FeaturedProjects() {
           <div className="fp-detail mt-7 flex flex-wrap gap-[14px] lg:absolute lg:left-[calc(830*var(--s))] lg:top-[calc(545*var(--s))] lg:mt-0 lg:gap-[calc(20*var(--s))]">
             <Link
               href={featured.href}
-              className="inline-flex h-[44px] items-center gap-[10px] whitespace-nowrap rounded-full bg-[hsl(var(--yellow))] px-[22px] text-[15px] font-bold shadow-[var(--shadow-sm)] transition-[transform,background-color] duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:bg-[hsl(var(--yellow-deep))] lg:h-[calc(40*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(22*var(--s))] lg:text-[calc(15*var(--s))]"
+              className="inline-flex h-[44px] items-center gap-[10px] whitespace-nowrap rounded-full bg-[hsl(var(--yellow))] px-[22px] text-[15px] font-bold text-[#111111] shadow-[var(--shadow-sm)] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:bg-[hsl(var(--yellow-deep))] hover:shadow-[0_0_20px_rgba(246,242,60,0.35)] lg:h-[calc(40*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(22*var(--s))] lg:text-[calc(15*var(--s))]"
             >
               View Case Study
               <ArrowUpRight className="h-[17px] w-[17px] lg:h-[calc(16*var(--s))] lg:w-[calc(16*var(--s))]" />
             </Link>
             <Link
               href={featured.href}
-              className={`inline-flex h-[44px] items-center gap-[10px] whitespace-nowrap rounded-full border border-[var(--glass-border-ink)] bg-[var(--glass-fill-strong)] px-[22px] text-[15px] font-semibold backdrop-blur-[22px] transition-transform duration-200 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[3px] lg:h-[calc(40*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(22*var(--s))] lg:text-[calc(15*var(--s))]`}
+              className={`inline-flex h-[44px] items-center gap-[10px] whitespace-nowrap rounded-full border border-[var(--border-hairline)] bg-[var(--surface-glass)] px-[22px] text-[15px] font-semibold text-[hsl(var(--foreground))] backdrop-blur-[22px] transition-all duration-200 ease-[var(--ease)] [transform:translateZ(0)] hover:-translate-y-[2px] hover:border-[hsl(var(--yellow))]/40 lg:h-[calc(40*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(22*var(--s))] lg:text-[calc(15*var(--s))]`}
             >
               Technical Breakdown
               <ArrowUpRight className="h-[17px] w-[17px] lg:h-[calc(16*var(--s))] lg:w-[calc(16*var(--s))]" />
@@ -238,21 +238,20 @@ export function FeaturedProjects() {
           className={`fp-selector mt-10 flex flex-col gap-[10px] rounded-[26px] p-[14px] shadow-[var(--shadow)] ${glass} lg:absolute lg:left-[calc(1330*var(--s))] lg:top-[calc(148*var(--s))] lg:mt-0 lg:w-[calc(246*var(--s))] lg:gap-[calc(14*var(--s))] lg:rounded-[calc(26*var(--s))] lg:p-[calc(26*var(--s))]`}
         >
           {selector.map((item) => {
-            const active = item.index === featured.index;
+            const active = item.title === featured.title;
             return (
               <Link
                 key={item.index}
                 href={item.href}
-                aria-current={active ? "true" : undefined}
-                className={`flex h-[52px] items-center gap-[14px] rounded-[16px] px-[18px] transition-colors duration-200 lg:h-[calc(42*var(--s))] lg:gap-[calc(12*var(--s))] lg:rounded-[calc(14*var(--s))] lg:px-[calc(14*var(--s))] ${
+                className={`flex items-center gap-[12px] rounded-full px-[14px] py-[10px] transition-colors lg:gap-[calc(12*var(--s))] lg:px-[calc(14*var(--s))] lg:py-[calc(9*var(--s))] ${
                   active
-                    ? "bg-[hsl(var(--yellow))] shadow-[0_10px_24px_rgba(246,242,60,0.5)]"
-                    : "hover:bg-[var(--ink-a04)]"
+                    ? "bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_0_16px_rgba(246,242,60,0.3)]"
+                    : "text-[hsl(var(--foreground))] hover:bg-[var(--surface-glass-strong)]"
                 }`}
               >
                 <span
                   className={`font-data text-[14px] font-bold lg:text-[calc(13*var(--s))] ${
-                    active ? "" : "text-[hsl(var(--ink-3))]"
+                    active ? "" : "text-[hsl(var(--text-muted))]"
                   }`}
                 >
                   {item.index}
@@ -290,7 +289,7 @@ export function FeaturedProjects() {
                   the card) and the link is flowed, not pinned, so a longer
                   title can never ride over it. */}
               <div className="relative z-10 lg:w-[calc(288*var(--s))]">
-                <div className="text-[48px] font-extrabold leading-none tracking-[-0.02em] text-[rgba(17,17,17,0.16)] lg:text-[calc(32*var(--s))]">
+                <div className="text-[48px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--yellow))]/35 lg:text-[calc(32*var(--s))]">
                   {project.index}
                 </div>
                 <Eyebrow
@@ -300,17 +299,17 @@ export function FeaturedProjects() {
                 >
                   {project.kind}
                 </Eyebrow>
-                <div className="mt-3 text-[20px] font-extrabold tracking-[-0.02em] lg:mt-[calc(7*var(--s))] lg:text-[calc(18*var(--s))]">
+                <div className="mt-3 text-[20px] font-extrabold tracking-[-0.02em] text-[hsl(var(--foreground))] lg:mt-[calc(7*var(--s))] lg:text-[calc(18*var(--s))]">
                   {project.title}
                 </div>
-                <p className="mt-3 text-[15px] leading-[1.45] text-[hsl(var(--ink-2))] lg:mt-[calc(7*var(--s))] lg:text-[calc(12*var(--s))] lg:leading-[calc(17*var(--s))]">
+                <p className="mt-3 text-[15px] leading-[1.45] text-[hsl(var(--text-secondary))] lg:mt-[calc(7*var(--s))] lg:text-[calc(12*var(--s))] lg:leading-[calc(17*var(--s))]">
                   {project.description}
                 </p>
               </div>
 
               <Link
                 href={project.href}
-                className="relative z-10 mt-5 inline-flex items-center gap-[9px] text-[15px] font-bold transition-transform duration-200 hover:translate-x-[3px] lg:mt-auto lg:pt-[calc(6*var(--s))] lg:text-[calc(13*var(--s))]"
+                className="relative z-10 mt-5 inline-flex items-center gap-[9px] text-[15px] font-bold text-[hsl(var(--foreground))] transition-all duration-200 hover:translate-x-[3px] hover:text-[hsl(var(--yellow))] lg:mt-auto lg:pt-[calc(6*var(--s))] lg:text-[calc(13*var(--s))]"
               >
                 View Project
                 <ArrowRight className="h-[16px] w-[16px] lg:h-[calc(14*var(--s))] lg:w-[calc(14*var(--s))]" />

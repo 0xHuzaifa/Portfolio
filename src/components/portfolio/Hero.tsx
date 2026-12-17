@@ -69,11 +69,11 @@ const capabilities = [
 ] as const;
 
 const glass =
-  "border border-white/[0.35] bg-white/[0.20] shadow-[0_24px_60px_rgba(0,0,0,0.08)] backdrop-blur-[20px] backdrop-saturate-150 [transform:translateZ(0)]";
+  "border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] shadow-[var(--shadow-sm)] backdrop-blur-[20px] backdrop-saturate-150 [transform:translateZ(0)]";
 
 /** Floating information panel: frosted, barely-there rim, soft float shadow. */
 const floatPanel =
-  "border border-white/[0.35] bg-white/[0.20] shadow-[0_24px_60px_rgba(0,0,0,0.08)] backdrop-blur-[20px] backdrop-saturate-150 [transform:translateZ(0)]";
+  "border border-[var(--surface-glass-border)] bg-[var(--surface-glass)] shadow-[var(--shadow-sm)] backdrop-blur-[20px] backdrop-saturate-150 [transform:translateZ(0)]";
 
 export function Hero() {
   const root = useRef<HTMLElement>(null);
@@ -90,7 +90,7 @@ export function Hero() {
     <section
       ref={root}
       style={stageStyle}
-      className="relative w-full overflow-hidden bg-[hsl(var(--beige-1))] text-[hsl(var(--ink-1))] lg:grid lg:h-svh lg:items-end lg:justify-items-center"
+      className="relative w-full overflow-hidden bg-[hsl(var(--background))] text-[hsl(var(--foreground))] transition-colors duration-300 lg:grid lg:h-svh lg:items-end lg:justify-items-center"
     >
       {/* Single fade target for the Trust scroll sequence: one wrapper, so the
           cleanup never collides with heroIdle's per-element tweens. */}
@@ -98,11 +98,17 @@ export function Hero() {
         style={scale}
         className="hero-stage relative flex flex-col px-6 pb-10 pt-[88px] md:px-8 lg:block lg:h-[calc(875*var(--s))] lg:w-[calc(1620*var(--s))] lg:px-0 lg:pb-0 lg:pt-0"
       >
-        {/* ---------- backdrop: wordmark + portrait ---------- */}
+        {/* ---------- backdrop: wordmark + portrait + atmospheric blue lighting ---------- */}
         <div
           style={scale}
           className="pointer-events-none absolute inset-x-0 top-[88px] h-[86vw] select-none lg:inset-0 lg:h-full"
         >
+          {/* Subtle blue ambient glow behind the portrait for cinematic technical depth */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute left-1/2 top-[40%] -translate-x-1/2 -translate-y-1/2 h-[340px] w-[340px] rounded-full bg-[radial-gradient(circle,rgba(59,130,246,0.18)_0%,rgba(59,130,246,0.06)_45%,transparent_70%)] blur-[40px] lg:left-[calc(900*var(--s))] lg:top-[calc(440*var(--s))] lg:h-[calc(650*var(--s))] lg:w-[calc(650*var(--s))] lg:blur-[calc(60*var(--s))]"
+          />
+
           {/* The mask is the word's own box, so the reveal line is its
               baseline — it rises out of itself, not off the screen. */}
           <div
@@ -111,7 +117,7 @@ export function Hero() {
             className="hero-wordmark absolute inset-x-0 top-[14%] overflow-hidden text-center lg:inset-x-auto lg:left-[calc(30*var(--s))] lg:top-[calc(41*var(--s))]"
             style={scale}
           >
-            <div className="hero-wordmark-text text-[21.7vw] font-extrabold leading-none tracking-[0.02em] text-[hsl(var(--yellow))] lg:text-[calc(346*var(--s))]">
+            <div className="hero-wordmark-text text-[21.7vw] font-extrabold leading-none tracking-[0.02em] text-[hsl(var(--yellow))] drop-shadow-[0_0_40px_rgba(246,242,60,0.15)] lg:text-[calc(346*var(--s))]">
               HUZAIFA
             </div>
           </div>
@@ -122,10 +128,10 @@ export function Hero() {
             height={1024}
             priority
             // ref: subject centred at x 852, image box 857px tall from y 77
-            className="hero-portrait absolute bottom-0 left-1/2 h-[76%] w-auto max-w-none -translate-x-1/2 object-contain lg:bottom-auto lg:left-[calc(848*var(--s))] lg:top-[calc(77*var(--s))] lg:h-[calc(728*var(--s))]"
+            className="hero-portrait absolute bottom-0 left-1/2 h-[76%] w-auto max-w-none -translate-x-1/2 object-contain drop-shadow-[0_20px_40px_rgba(0,0,0,0.35)] lg:bottom-auto lg:left-[calc(848*var(--s))] lg:top-[calc(77*var(--s))] lg:h-[calc(728*var(--s))]"
             style={scale}
           />
-          <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(to_top,hsl(var(--beige-1)),transparent)] lg:hidden" />
+          <div className="absolute inset-x-0 bottom-0 h-28 bg-[linear-gradient(to_top,hsl(var(--background)),transparent)] lg:hidden" />
         </div>
 
         {/* ---------- foreground ---------- */}
@@ -135,17 +141,17 @@ export function Hero() {
         >
           {/* copy column — ref x 60 */}
           <div className="lg:absolute lg:left-[calc(60*var(--s))] lg:top-[calc(378*var(--s))] lg:w-[calc(380*var(--s))]">
-            <p className="hero-support text-[14px] font-bold leading-[1.2] tracking-[0.02em] lg:text-[calc(14*var(--s))]">
+            <p className="hero-support text-[14px] font-bold leading-[1.2] tracking-[0.02em] text-[hsl(var(--foreground))]/90 lg:text-[calc(14*var(--s))]">
               FULL-STACK DEVELOPER (MERN/PERN)
             </p>
-            <h1 className="hero-left mt-[22px] text-[clamp(2.75rem,11vw,62px)] font-extrabold leading-[1.03] tracking-[-0.03em] lg:mt-[calc(19*var(--s))] lg:text-[calc(62*var(--s))]">
+            <h1 className="hero-left mt-[22px] text-[clamp(2.75rem,11vw,62px)] font-extrabold leading-[1.03] tracking-[-0.03em] text-[hsl(var(--foreground))] lg:mt-[calc(19*var(--s))] lg:text-[calc(62*var(--s))]">
               I Build<span className="text-[hsl(var(--yellow-deep))]">.</span>
               <br />
               Ship<span className="text-[hsl(var(--yellow-deep))]">.</span>
               <br />
               Scale<span className="text-[hsl(var(--yellow-deep))]">.</span>
             </h1>
-            <p className="hero-support mt-[26px] max-w-[300px] text-[16px] leading-[1.56] text-[hsl(var(--ink-2))] lg:mt-[calc(20*var(--s))] lg:max-w-[calc(285*var(--s))] lg:text-[calc(16*var(--s))]">
+            <p className="hero-support mt-[26px] max-w-[300px] text-[16px] leading-[1.56] text-[hsl(var(--text-secondary))] lg:mt-[calc(20*var(--s))] lg:max-w-[calc(285*var(--s))] lg:text-[calc(16*var(--s))]">
               I build production-grade web systems with clean architecture,
               powerful APIs, and exceptional user experiences.
             </p>
@@ -156,7 +162,7 @@ export function Hero() {
             <div className="mt-[30px] flex flex-wrap gap-[14px] sm:gap-[21px] lg:mt-[calc(24*var(--s))] lg:flex-nowrap lg:gap-[calc(21*var(--s))]">
               <Link
                 href="/contact"
-                className="hero-cta group relative isolate inline-flex h-[48px] shrink-0 items-center gap-[10px] overflow-hidden whitespace-nowrap rounded-2xl border border-[hsl(var(--yellow))] px-[20px] text-[16px] font-bold shadow-[var(--shadow-sm)] transition-[transform,box-shadow] duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:shadow-[var(--shadow)] lg:h-[calc(48*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(20*var(--s))] lg:text-[calc(16*var(--s))]"
+                className="hero-cta group relative isolate inline-flex h-[48px] shrink-0 items-center gap-[10px] overflow-hidden whitespace-nowrap rounded-2xl border border-[hsl(var(--yellow))] px-[20px] text-[16px] font-bold text-[#111111] shadow-[var(--shadow-sm)] transition-[transform,box-shadow] duration-200 ease-[var(--ease)] hover:-translate-y-[2px] hover:shadow-[0_0_24px_rgba(246,242,60,0.4)] lg:h-[calc(48*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(20*var(--s))] lg:text-[calc(16*var(--s))]"
               >
                 {/* the poured liquid: rises from below, its surface drifting */}
                 <span
@@ -172,12 +178,12 @@ export function Hero() {
                     <path d="M0 12V6q12.5-6 25 0t25 0 25 0 25 0 25 0 25 0 25 0 25 0v6z" />
                   </svg>
                 </span>
-                <Calendar className="hero-fill-icon h-[18px] w-[18px] lg:h-[calc(18*var(--s))] lg:w-[calc(18*var(--s))]" />
+                <Calendar className="hero-fill-icon h-[18px] w-[18px] text-[#111111] lg:h-[calc(18*var(--s))] lg:w-[calc(18*var(--s))]" />
                 Book a Call
               </Link>
               <Link
                 href="/systems"
-                className={`hero-cta inline-flex h-[48px] shrink-0 items-center gap-[10px] whitespace-nowrap rounded-2xl px-[22px] text-[16px] font-bold transition-transform duration-200 ease-[var(--ease)] hover:-translate-y-[3px] ${glass} lg:h-[calc(48*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(22*var(--s))] lg:text-[calc(16*var(--s))]`}
+                className={`hero-cta inline-flex h-[48px] shrink-0 items-center gap-[10px] whitespace-nowrap rounded-2xl px-[22px] text-[16px] font-bold text-[hsl(var(--foreground))] transition-all duration-200 ease-[var(--ease)] hover:-translate-y-[3px] hover:border-[hsl(var(--yellow))]/40 ${glass} lg:h-[calc(48*var(--s))] lg:gap-[calc(10*var(--s))] lg:px-[calc(22*var(--s))] lg:text-[calc(16*var(--s))]`}
               >
                 View My Work
                 <ArrowRight className="h-[18px] w-[18px] lg:h-[calc(18*var(--s))] lg:w-[calc(18*var(--s))]" />
@@ -196,17 +202,17 @@ export function Hero() {
                     : "lg:absolute lg:left-[calc(443*var(--s))] lg:top-[calc(581*var(--s))] lg:w-[calc(196*var(--s))]"
                 } lg:gap-[calc(14*var(--s))] lg:rounded-[calc(24*var(--s))] lg:p-[calc(14*var(--s))]`}
               >
-                <span className="hero-accent flex h-[61px] w-[61px] flex-none items-center justify-center rounded-[16px] bg-[hsl(var(--yellow))] lg:h-[calc(61*var(--s))] lg:w-[calc(61*var(--s))] lg:rounded-[calc(16*var(--s))]">
+                <span className="hero-accent flex h-[61px] w-[61px] flex-none items-center justify-center rounded-[16px] bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_4px_16px_rgba(246,242,60,0.3)] lg:h-[calc(61*var(--s))] lg:w-[calc(61*var(--s))] lg:rounded-[calc(16*var(--s))]">
                   <Icon
                     className="h-[28px] w-[28px] lg:h-[calc(28*var(--s))] lg:w-[calc(28*var(--s))]"
                     strokeWidth={2.2}
                   />
                 </span>
                 <div>
-                  <div className="text-[26px] font-extrabold leading-none tracking-[-0.02em] lg:text-[calc(26*var(--s))]">
+                  <div className="text-[26px] font-extrabold leading-none tracking-[-0.02em] text-[hsl(var(--foreground))] lg:text-[calc(26*var(--s))]">
                     {value}
                   </div>
-                  <div className="mt-[5px] font-bold text-[14px] leading-[1.18]  lg:mt-[calc(5*var(--s))] lg:text-[calc(13*var(--s))]">
+                  <div className="mt-[5px] font-bold text-[14px] leading-[1.18] text-[hsl(var(--text-secondary))] lg:mt-[calc(5*var(--s))] lg:text-[calc(13*var(--s))]">
                     {label[0]}
                     <br />
                     {label[1]}
@@ -225,13 +231,13 @@ export function Hero() {
                 key={label}
                 className="flex items-center gap-[11px] lg:gap-[calc(11*var(--s))]"
               >
-                <span className="flex h-[28px] w-[28px] flex-none items-center justify-center rounded-[8px] bg-[hsl(var(--yellow))] lg:h-[calc(28*var(--s))] lg:w-[calc(28*var(--s))] lg:rounded-[calc(8*var(--s))]">
+                <span className="flex h-[28px] w-[28px] flex-none items-center justify-center rounded-[8px] bg-[hsl(var(--yellow))] text-[#111111] shadow-[0_2px_8px_rgba(246,242,60,0.25)] lg:h-[calc(28*var(--s))] lg:w-[calc(28*var(--s))] lg:rounded-[calc(8*var(--s))]">
                   <Icon
                     className="h-[15px] w-[15px] lg:h-[calc(15*var(--s))] lg:w-[calc(15*var(--s))]"
                     strokeWidth={2.1}
                   />
                 </span>
-                <span className="whitespace-nowrap text-[14px] font-bold tracking-[-0.01em] lg:text-[calc(14*var(--s))]">
+                <span className="whitespace-nowrap text-[14px] font-bold tracking-[-0.01em] text-[hsl(var(--foreground))] lg:text-[calc(14*var(--s))]">
                   {label}
                 </span>
               </div>
@@ -240,12 +246,12 @@ export function Hero() {
 
           {/* tagline — ref x 1319, text box top 620, rule at y 719 */}
           <div className="hero-right lg:absolute lg:left-[calc(1319*var(--s))] lg:top-[calc(618*var(--s))] lg:w-[calc(255*var(--s))]">
-            <p className="text-[20px] leading-[1.5] lg:text-[calc(20*var(--s))]">
+            <p className="text-[20px] leading-[1.5] text-[hsl(var(--foreground))] lg:text-[calc(20*var(--s))]">
               Turning ideas into powerful{" "}
-              <strong className="font-bold">digital products</strong> that
-              create <strong className="font-bold">real impact.</strong>
+              <strong className="font-bold text-[hsl(var(--yellow))]">digital products</strong> that
+              create <strong className="font-bold text-[hsl(var(--foreground))]">real impact.</strong>
             </p>
-            <div className="mt-[18px] h-[5px] w-[55px] rounded-[2px] bg-[hsl(var(--yellow))] lg:mt-[calc(11*var(--s))] lg:h-[calc(5*var(--s))] lg:w-[calc(55*var(--s))] lg:rounded-[calc(2*var(--s))]" />
+            <div className="mt-[18px] h-[5px] w-[55px] rounded-[2px] bg-[hsl(var(--yellow))] shadow-[0_0_12px_rgba(246,242,60,0.35)] lg:mt-[calc(11*var(--s))] lg:h-[calc(5*var(--s))] lg:w-[calc(55*var(--s))] lg:rounded-[calc(2*var(--s))]" />
           </div>
 
           {/* capability strip — ref 30/805, 1558x105 */}
@@ -255,19 +261,19 @@ export function Hero() {
             {capabilities.map(({ icon: Icon, title, detail }) => (
               <div
                 key={title}
-                className="flex items-center gap-[20px] border-b border-[var(--ink-a08)] px-[26px] py-5 last:border-b-0 lg:h-full lg:gap-[calc(20*var(--s))] lg:border-b-0 lg:border-r lg:pl-[calc(56*var(--s))] lg:pr-[calc(10*var(--s))] lg:py-0 lg:last:border-r-0"
+                className="flex items-center gap-[20px] border-b border-[var(--border-hairline)] px-[26px] py-5 last:border-b-0 lg:h-full lg:gap-[calc(20*var(--s))] lg:border-b-0 lg:border-r lg:pl-[calc(56*var(--s))] lg:pr-[calc(10*var(--s))] lg:py-0 lg:last:border-r-0"
               >
-                <span className="flex h-[50px] w-[50px] flex-none items-center justify-center rounded-[12px] bg-[hsl(var(--ink-1))] lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))] lg:rounded-[calc(12*var(--s))]">
+                <span className="flex h-[50px] w-[50px] flex-none items-center justify-center rounded-[12px] border border-[var(--border-hairline)] bg-[var(--surface-glass-strong)] shadow-inner lg:h-[calc(50*var(--s))] lg:w-[calc(50*var(--s))] lg:rounded-[calc(12*var(--s))]">
                   <Icon
-                    className="h-[24px] w-[24px] text-[hsl(var(--yellow))] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
+                    className="h-[24px] w-[24px] text-[hsl(var(--yellow))] drop-shadow-[0_0_8px_rgba(246,242,60,0.3)] lg:h-[calc(24*var(--s))] lg:w-[calc(24*var(--s))]"
                     strokeWidth={2.1}
                   />
                 </span>
                 <div>
-                  <div className="whitespace-nowrap text-[14px] font-bold tracking-[0.02em] lg:text-[calc(13.5*var(--s))]">
+                  <div className="whitespace-nowrap text-[14px] font-bold tracking-[0.02em] text-[hsl(var(--foreground))] lg:text-[calc(13.5*var(--s))]">
                     {title}
                   </div>
-                  <div className="mt-[3px] text-[14px] text-[hsl(var(--ink-2))] lg:mt-[calc(3*var(--s))] lg:text-[calc(14*var(--s))]">
+                  <div className="mt-[3px] text-[14px] text-[hsl(var(--text-secondary))] lg:mt-[calc(3*var(--s))] lg:text-[calc(14*var(--s))]">
                     {detail}
                   </div>
                 </div>

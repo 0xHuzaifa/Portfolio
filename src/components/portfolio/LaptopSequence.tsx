@@ -127,7 +127,14 @@ export function LaptopSequence({ className = "" }: { className?: string }) {
   }, []);
 
   return (
-    <div className={`relative ${className}`}>
+    <div
+      className={`relative rounded-2xl overflow-hidden dark:[mask-image:radial-gradient(ellipse_at_center,black_74%,transparent_99%)] ${className}`}
+    >
+      {/* Ambient blue glow behind laptop in dark mode for technical depth */}
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-10 hidden rounded-2xl bg-[radial-gradient(ellipse_at_center,rgba(59,130,246,0.16),transparent_65%)] blur-xl dark:block"
+      />
       {/* The real element: carries the alt text, holds the layout, and is what
           mobile, reduced-motion and no-JS visitors see. */}
       <Image
