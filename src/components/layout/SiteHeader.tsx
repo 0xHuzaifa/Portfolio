@@ -24,10 +24,7 @@ export function SiteHeader() {
   }, [pathname]);
 
   return (
-    <header
-      style={stageStyle}
-      className="fixed inset-x-0 top-0 z-50 border-b border-[var(--border-hairline)]/60 bg-[hsl(var(--background))]/80 backdrop-blur-lg transition-colors duration-300"
-    >
+    <header style={stageStyle} className="fixed inset-x-0 top-0 z-50">
       <div
         style={scale}
         className="site-nav mx-auto flex h-[88px] items-center justify-between px-6 md:px-11 lg:h-[calc(88*var(--s))] lg:w-[calc(1620*var(--s))] lg:px-[calc(44*var(--s))]"
